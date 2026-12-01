@@ -180,18 +180,6 @@
         "id": 15
     },
     {
-        "title": "Visite olfactive des collections",
-        "category": "rasso",
-        "date": "2027-05-16",
-        "city": "Roubaix (59)",
-        "lat": 50.692168,
-        "lng": 3.167645,
-        "description": "Le 3e dimanche de chaque mois de 16h15 à 17h15, le musée La Piscine propose un itinéraire olfactif à travers les œuvres de nos collections",
-        "url": "https://openagenda.com/region-hauts-de-france/events/olfactorenbezoek-van-de-collecties-6847448",
-        "stages": [],
-        "id": 16
-    },
-    {
         "title": "LA COLLECTION TINELLE",
         "category": "rasso",
         "date": "2032-01-01",
@@ -200,6 +188,18 @@
         "lng": 2.307504,
         "description": "Proposition de spectacle pour le catalogue culturel du Loiret",
         "url": "https://openagenda.com/catalogue-culturel-du-loiret/events/la-collection-tinelle-640340",
+        "stages": [],
+        "id": 16
+    },
+    {
+        "title": "Visite olfactive des collections",
+        "category": "rasso",
+        "date": "2027-05-16",
+        "city": "Roubaix (59)",
+        "lat": 50.692168,
+        "lng": 3.167645,
+        "description": "Le 3e dimanche de chaque mois de 16h15 à 17h15, le musée La Piscine propose un itinéraire olfactif à travers les œuvres de nos collections",
+        "url": "https://openagenda.com/region-hauts-de-france/events/olfactorenbezoek-van-de-collecties-6847448",
         "stages": [],
         "id": 17
     },
@@ -288,18 +288,6 @@
         "id": 24
     },
     {
-        "title": "Empreintes de regards – Portraits d’artistes de la collection photographique de László Vass",
-        "category": "rasso",
-        "date": "2027-05-15",
-        "city": "Veszprém (82)",
-        "lat": 47.095013,
-        "lng": 17.904914,
-        "description": "La collection privée de László Vass, l’une des références majeures des courants hongrois et internationaux géométriques, constructivistes et non figuratifs, est largement reconnue. En revanche, le…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/empreintes-de-regards-portraits-dartistes-de-la-collection-photographique-de-laszlo-vass",
-        "stages": [],
-        "id": 25
-    },
-    {
         "title": "Entre précision et pragmatisme: l’étude sanitaire d’une collection de négatifs souples.",
         "category": "rasso",
         "date": "2027-09-28",
@@ -308,6 +296,18 @@
         "lng": 6.145267,
         "description": "Dans le cadre des cafés interactifs Memoriav & Programme Off du Bicentenaire de la Photographie",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/entre-precision-et-pragmatisme-letude-sanitaire-dune-collection-de-negatifs-souples-dans-le-cadre-des-cafes-interactifs-memoriav",
+        "stages": [],
+        "id": 25
+    },
+    {
+        "title": "Empreintes de regards – Portraits d’artistes de la collection photographique de László Vass",
+        "category": "rasso",
+        "date": "2027-05-15",
+        "city": "Veszprém (82)",
+        "lat": 47.095013,
+        "lng": 17.904914,
+        "description": "La collection privée de László Vass, l’une des références majeures des courants hongrois et internationaux géométriques, constructivistes et non figuratifs, est largement reconnue. En revanche, le…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/empreintes-de-regards-portraits-dartistes-de-la-collection-photographique-de-laszlo-vass",
         "stages": [],
         "id": 26
     },
@@ -336,18 +336,6 @@
         "id": 28
     },
     {
-        "title": "Le sommeil dans les collections du MusBA",
-        "category": "rasso",
-        "date": "2026-12-16",
-        "city": "Bordeaux (33)",
-        "lat": 44.837462,
-        "lng": -0.581143,
-        "description": "visite commentée autour des collections permanentes.",
-        "url": "https://openagenda.com/ville-de-bordeaux/events/visite-commentee-autour-des-collections-permanentes-1524850",
-        "stages": [],
-        "id": 29
-    },
-    {
         "title": "Le verre, au-delà de la matière. Les collections du Cirva",
         "category": "rasso",
         "date": "2026-12-06",
@@ -357,19 +345,19 @@
         "description": "Visite commentée de l'exposition",
         "url": "https://openagenda.com/coolturalia/events/le-verre-au-dela-de-la-matiere-les-collections-du-cirva-6723119",
         "stages": [],
-        "id": 30
+        "id": 29
     },
     {
-        "title": "Collection et vie de Françis Chevalier, cheminot de Morat",
+        "title": "Le sommeil dans les collections du MusBA",
         "category": "rasso",
-        "date": "2027-05-02",
-        "city": "Morat (32)",
-        "lat": 46.923839,
-        "lng": 7.112396,
-        "description": "Cette exposition est consacrée à la vie et à l’œuvre de Francis Chevalier (1937–2021), ancien chef de gare et formateur d’apprentis aux CFF (SBB/FFS) et membre fondateur de l’ESMC. Passionné de…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/sammlung-und-leben-von-francis-chevalier-eisenbahner-aus-murten",
+        "date": "2026-12-16",
+        "city": "Bordeaux (33)",
+        "lat": 44.837462,
+        "lng": -0.581143,
+        "description": "visite commentée autour des collections permanentes.",
+        "url": "https://openagenda.com/ville-de-bordeaux/events/visite-commentee-autour-des-collections-permanentes-1524850",
         "stages": [],
-        "id": 31
+        "id": 30
     },
     {
         "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #7 - Damarice Amao",
@@ -380,6 +368,18 @@
         "lng": 2.363348,
         "description": "#7 -- Damarice Amao - \\[titre à venir\\]",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heredar-colecciones-fotograficas-postcoloniales-en-mundos-africanos-6",
+        "stages": [],
+        "id": 31
+    },
+    {
+        "title": "Collection et vie de Françis Chevalier, cheminot de Morat",
+        "category": "rasso",
+        "date": "2027-05-02",
+        "city": "Morat (32)",
+        "lat": 46.923839,
+        "lng": 7.112396,
+        "description": "Cette exposition est consacrée à la vie et à l’œuvre de Francis Chevalier (1937–2021), ancien chef de gare et formateur d’apprentis aux CFF (SBB/FFS) et membre fondateur de l’ESMC. Passionné de…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/sammlung-und-leben-von-francis-chevalier-eisenbahner-aus-murten",
         "stages": [],
         "id": 32
     },
@@ -468,18 +468,6 @@
         "id": 39
     },
     {
-        "title": "S'enraciner dans nos origines, la collection de Nathalie Casabo Emprin en Ardèche verte",
-        "category": "rasso",
-        "date": "2027-07-12",
-        "city": "Annonay (07)",
-        "lat": 45.237162,
-        "lng": 4.670284,
-        "description": "S’enraciner…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/senracinerla-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
-        "stages": [],
-        "id": 40
-    },
-    {
         "title": "Lancement de la mise en ligne des collections",
         "category": "rasso",
         "date": "2027-09-25",
@@ -489,19 +477,19 @@
         "description": "Le CRP/ Centre régional de la photographie Hauts-de-France célèbre le lancement de la mise en ligne de ses collections lors du vernissage de l'exposition « Donner à voir. 10.000 photographies dans du…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lancement-de-la-mise-en-ligne-des-collections",
         "stages": [],
-        "id": 41
+        "id": 40
     },
     {
-        "title": "S’enraciner dans la vie - Sida et prévention \n(S’enraciner :  La collection de Nathalie Casabo-Emprin en Ardèche verte)",
+        "title": "S'enraciner dans nos origines, la collection de Nathalie Casabo Emprin en Ardèche verte",
         "category": "rasso",
-        "date": "2027-07-02",
+        "date": "2027-07-12",
         "city": "Annonay (07)",
-        "lat": 45.24019,
-        "lng": 4.669102,
-        "description": "S’enraciner dans la vie",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-senraciner-dans-la-vie-sida-et-prevention-senraciner-la-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
+        "lat": 45.237162,
+        "lng": 4.670284,
+        "description": "S’enraciner…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/senracinerla-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
         "stages": [],
-        "id": 42
+        "id": 41
     },
     {
         "title": "Donner à voir. 10 000 photographies dans les collections du CRP/",
@@ -512,6 +500,18 @@
         "lng": 3.385825,
         "description": "Le CRP/ Centre régional de la photographie Hauts-de-France célèbre la photographie en ouvrant grand ses collections ! Avec la mise en ligne de l’intégralité de ses fonds le…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/donner-a-voir-10-000-photographies-dans-les-collections-du-crp",
+        "stages": [],
+        "id": 42
+    },
+    {
+        "title": "S’enraciner dans la vie - Sida et prévention \n(S’enraciner :  La collection de Nathalie Casabo-Emprin en Ardèche verte)",
+        "category": "rasso",
+        "date": "2027-07-02",
+        "city": "Annonay (07)",
+        "lat": 45.24019,
+        "lng": 4.669102,
+        "description": "S’enraciner dans la vie",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-senraciner-dans-la-vie-sida-et-prevention-senraciner-la-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
         "stages": [],
         "id": 43
     },
@@ -552,14 +552,14 @@
         "id": 46
     },
     {
-        "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #3 - Bronwyn Lace & Neo Muyanga",
+        "title": "Exposition GRAND ANGLE - Dialogue entre les collections du musée des Beaux-Arts d’Agen et les photographies du Frac MÉCA",
         "category": "rasso",
-        "date": "2026-11-30",
-        "city": "Saint-Denis (93)",
-        "lat": 48.945582,
-        "lng": 2.363348,
-        "description": "Cycle de conférences proposé par Christine Barthe (musée du quai Branly – Jacques Chirac), Inès Boufouchk (ECPAD), Annabelle Lacour (musée du quai Branly – Jacques Chirac), Marian Nur Goni Paris 8), …",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heriter-collections-photographiques-postcoloniales-en-mondes-africains-3",
+        "date": "2027-02-04",
+        "city": "Agen (47)",
+        "lat": 44.203034,
+        "lng": 0.61413,
+        "description": "L’exposition réunit des oeuvres des collections du musée des Beaux-Arts d’Agen, mises en résonance avec des photographies issues de la collection du Frac Nouvelle-Aquitaine MÉCA, dans le cadre d’une…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-grand-angle-dialogue-entre-les-collections-du-musee-des-beaux-arts-dagen-et-les-photographies-du-frac-meca",
         "stages": [],
         "id": 47
     },
@@ -576,18 +576,6 @@
         "id": 48
     },
     {
-        "title": "Exposition GRAND ANGLE - Dialogue entre les collections du musée des Beaux-Arts d’Agen et les photographies du Frac MÉCA",
-        "category": "rasso",
-        "date": "2027-02-04",
-        "city": "Agen (47)",
-        "lat": 44.203034,
-        "lng": 0.61413,
-        "description": "L’exposition réunit des oeuvres des collections du musée des Beaux-Arts d’Agen, mises en résonance avec des photographies issues de la collection du Frac Nouvelle-Aquitaine MÉCA, dans le cadre d’une…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-grand-angle-dialogue-entre-les-collections-du-musee-des-beaux-arts-dagen-et-les-photographies-du-frac-meca",
-        "stages": [],
-        "id": 49
-    },
-    {
         "title": "RENCONTRE AVEC GABRIELLA CENDOYA BERGARECHE - Collectionneuse de Livre-Photos",
         "category": "rasso",
         "date": "2026-12-05",
@@ -597,7 +585,7 @@
         "description": "SALON DU LIVRE-PHOTO ASCAIN",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/rencontre-avec-gabriella-cendoya-bergareche-collectionneuse-de-livre-photo",
         "stages": [],
-        "id": 50
+        "id": 49
     },
     {
         "title": "Musée Réattu, une collection photographique pionnière",
@@ -609,7 +597,7 @@
         "description": "Le directeur du Musée Réattu, Daniel Rouvier, présente l’histoire et l’esprit de la collection du musée à Arles. Dès 1965, le Musée Réattu se distingue en devenant le premier musée de France à…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/comment-arles-est-devenue-la-capitale-de-la-photographie",
         "stages": [],
-        "id": 51
+        "id": 50
     },
     {
         "title": "S'enraciner dans la terre, l'humain, la matière, la collection de Nathalie Casabo Emprin en Ardèche verte",
@@ -621,7 +609,7 @@
         "description": "Rencontre avec Nathalie Casabo Emprin au sujet de sa collection",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/senraciner-la-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
         "stages": [],
-        "id": 52
+        "id": 51
     },
     {
         "title": "Sêma. De l’image au récit méditerranéen - Un regard sur la collection photographique de la Fondation des Treilles.",
@@ -633,7 +621,7 @@
         "description": "Sêma. De l’image au récit méditerranéen",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/sema-de-limage-au-recit-mediterraneen-un-regard-sur-la-collection-photographique-de-la-fondation-des-treilles",
         "stages": [],
-        "id": 53
+        "id": 52
     },
     {
         "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #4 - Amandine Nana",
@@ -645,7 +633,7 @@
         "description": "Cycle de conférences proposé par Christine Barthe (musée du quai Branly – Jacques Chirac), Inès Boufouchk (ECPAD), Annabelle Lacour (musée du quai Branly – Jacques Chirac), Marian Nur Goni Paris 8), …",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heriter-collections-photographiques-postcoloniales-en-mondes-africains-4",
         "stages": [],
-        "id": 54
+        "id": 53
     },
     {
         "title": "Visite commentée du dimanche de l'exposition collective Réinventer la photographie #2",
@@ -657,7 +645,7 @@
         "description": "Visite commentée gratuite de l'exposition collective Réinventer la photographie #2",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-du-dimanche-de-lexposition-collective-reinventer-la-photographie-2",
         "stages": [],
-        "id": 55
+        "id": 54
     },
     {
         "title": "Réinventer la photographie #1, exposition collective.",
@@ -669,7 +657,7 @@
         "description": "Réinventer la photographie, est une exposition collective articulant les travaux issus des 15 projets lauréats de la Commande photographique nationale confiée par le ministère de la Culture au…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-collective-reinventer-la-photographie-1",
         "stages": [],
-        "id": 56
+        "id": 55
     },
     {
         "title": "Visite commentée du dimanche de l'exposition collective Réinventer la photographie #1",
@@ -681,7 +669,7 @@
         "description": "Visite commentée gratuite de l'exposition collective Réinventer la photographie #1",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-du-dimanche-de-lexposition-collective-reinventer-la-photographie-1",
         "stages": [],
-        "id": 57
+        "id": 56
     },
     {
         "title": "Exposition collective - Comme une forme commune",
@@ -693,7 +681,7 @@
         "description": "Créé en mai 2020, le Collectif Hors Format réunit, aujourd’hui, huit photojournalistes et photographes documentaires : Victorine Alisse, Philémon Barbier, Audrey Delaporte, Léo Keler, Paul Lemaire…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-collective-comme-une-forme-commune",
         "stages": [],
-        "id": 58
+        "id": 57
     },
     {
         "title": "Visite commentée pour les groupes de l'exposition collective Réinventer la photographie #1",
@@ -705,7 +693,7 @@
         "description": "Adaptée au niveau, à la nature de votre groupe et aux objectifs pédagogiques que vous poursuivez, ces visites prennent la forme d'un échange autour des oeuvres. Elles s'appuient sur l'apprentissage à…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-de-lexposition-collective-reinventer-la-photographie-1",
         "stages": [],
-        "id": 59
+        "id": 58
     },
     {
         "title": "Salon Autonomic Lille Europe",
@@ -717,6 +705,6 @@
         "description": "L’événement majeur dédié au Handicap et au Grand Âge en France",
         "url": "https://openagenda.com/region-hauts-de-france/events/salon-autonomic-lille-europe",
         "stages": [],
-        "id": 60
+        "id": 59
     }
 ]
