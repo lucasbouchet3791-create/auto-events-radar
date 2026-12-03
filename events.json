@@ -360,6 +360,18 @@
         "id": 30
     },
     {
+        "title": "Collection et vie de Françis Chevalier, cheminot de Morat",
+        "category": "rasso",
+        "date": "2027-05-02",
+        "city": "Morat (32)",
+        "lat": 46.923839,
+        "lng": 7.112396,
+        "description": "Cette exposition est consacrée à la vie et à l’œuvre de Francis Chevalier (1937–2021), ancien chef de gare et formateur d’apprentis aux CFF (SBB/FFS) et membre fondateur de l’ESMC. Passionné de…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/sammlung-und-leben-von-francis-chevalier-eisenbahner-aus-murten",
+        "stages": [],
+        "id": 31
+    },
+    {
         "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #7 - Damarice Amao",
         "category": "rasso",
         "date": "2027-03-08",
@@ -369,7 +381,7 @@
         "description": "#7 -- Damarice Amao - \\[titre à venir\\]",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heredar-colecciones-fotograficas-postcoloniales-en-mundos-africanos-6",
         "stages": [],
-        "id": 31
+        "id": 32
     },
     {
         "title": "L’histoire de la photographie à Genève, à travers les collections de la Bibliothèque de Genève",
@@ -380,18 +392,6 @@
         "lng": 6.145267,
         "description": "Programme Off — Rendez-vous en lien avec le Bicentenaire de la Photographie",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lhistoire-de-la-photographie-a-geneve-a-travers-les-collections-de-la-bibliotheque-de-geneve-3987484",
-        "stages": [],
-        "id": 32
-    },
-    {
-        "title": "Collection et vie de Françis Chevalier, cheminot de Morat",
-        "category": "rasso",
-        "date": "2027-05-02",
-        "city": "Morat (32)",
-        "lat": 46.923839,
-        "lng": 7.112396,
-        "description": "Cette exposition est consacrée à la vie et à l’œuvre de Francis Chevalier (1937–2021), ancien chef de gare et formateur d’apprentis aux CFF (SBB/FFS) et membre fondateur de l’ESMC. Passionné de…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/sammlung-und-leben-von-francis-chevalier-eisenbahner-aus-murten",
         "stages": [],
         "id": 33
     },
@@ -600,18 +600,6 @@
         "id": 50
     },
     {
-        "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #4 - Amandine Nana",
-        "category": "rasso",
-        "date": "2026-12-07",
-        "city": "Saint-Denis (93)",
-        "lat": 48.945582,
-        "lng": 2.363348,
-        "description": "Cycle de conférences proposé par Christine Barthe (musée du quai Branly – Jacques Chirac), Inès Boufouchk (ECPAD), Annabelle Lacour (musée du quai Branly – Jacques Chirac), Marian Nur Goni Paris 8), …",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heriter-collections-photographiques-postcoloniales-en-mondes-africains-4",
-        "stages": [],
-        "id": 51
-    },
-    {
         "title": "Sêma. De l’image au récit méditerranéen - Un regard sur la collection photographique de la Fondation des Treilles.",
         "category": "rasso",
         "date": "2027-06-21",
@@ -620,6 +608,18 @@
         "lng": 6.475931,
         "description": "Sêma. De l’image au récit méditerranéen",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/sema-de-limage-au-recit-mediterraneen-un-regard-sur-la-collection-photographique-de-la-fondation-des-treilles",
+        "stages": [],
+        "id": 51
+    },
+    {
+        "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #4 - Amandine Nana",
+        "category": "rasso",
+        "date": "2026-12-07",
+        "city": "Saint-Denis (93)",
+        "lat": 48.945582,
+        "lng": 2.363348,
+        "description": "Cycle de conférences proposé par Christine Barthe (musée du quai Branly – Jacques Chirac), Inès Boufouchk (ECPAD), Annabelle Lacour (musée du quai Branly – Jacques Chirac), Marian Nur Goni Paris 8), …",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heriter-collections-photographiques-postcoloniales-en-mondes-africains-4",
         "stages": [],
         "id": 52
     },
@@ -660,18 +660,6 @@
         "id": 55
     },
     {
-        "title": "Visite commentée pour les groupes de l'exposition collective Réinventer la photographie #1",
-        "category": "rasso",
-        "date": "2027-02-02",
-        "city": "Pontault-Combault (77)",
-        "lat": 48.801484,
-        "lng": 2.606385,
-        "description": "Adaptée au niveau, à la nature de votre groupe et aux objectifs pédagogiques que vous poursuivez, ces visites prennent la forme d'un échange autour des oeuvres. Elles s'appuient sur l'apprentissage à…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-de-lexposition-collective-reinventer-la-photographie-1",
-        "stages": [],
-        "id": 56
-    },
-    {
         "title": "Exposition collective - Comme une forme commune",
         "category": "rasso",
         "date": "2027-03-08",
@@ -681,18 +669,18 @@
         "description": "Créé en mai 2020, le Collectif Hors Format réunit, aujourd’hui, huit photojournalistes et photographes documentaires : Victorine Alisse, Philémon Barbier, Audrey Delaporte, Léo Keler, Paul Lemaire…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-collective-comme-une-forme-commune",
         "stages": [],
-        "id": 57
+        "id": 56
     },
     {
-        "title": "Salon Autonomic Lille Europe",
+        "title": "Visite commentée pour les groupes de l'exposition collective Réinventer la photographie #1",
         "category": "rasso",
-        "date": "2026-12-02",
-        "city": "Lille (59)",
-        "lat": 50.632538,
-        "lng": 3.078144,
-        "description": "L’événement majeur dédié au Handicap et au Grand Âge en France",
-        "url": "https://openagenda.com/region-hauts-de-france/events/salon-autonomic-lille-europe",
+        "date": "2027-02-02",
+        "city": "Pontault-Combault (77)",
+        "lat": 48.801484,
+        "lng": 2.606385,
+        "description": "Adaptée au niveau, à la nature de votre groupe et aux objectifs pédagogiques que vous poursuivez, ces visites prennent la forme d'un échange autour des oeuvres. Elles s'appuient sur l'apprentissage à…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-de-lexposition-collective-reinventer-la-photographie-1",
         "stages": [],
-        "id": 58
+        "id": 57
     }
 ]
