@@ -180,18 +180,6 @@
         "id": 15
     },
     {
-        "title": "Visite olfactive des collections",
-        "category": "rasso",
-        "date": "2027-05-16",
-        "city": "Roubaix (59)",
-        "lat": 50.692168,
-        "lng": 3.167645,
-        "description": "Le 3e dimanche de chaque mois de 16h15 à 17h15, le musée La Piscine propose un itinéraire olfactif à travers les œuvres de nos collections",
-        "url": "https://openagenda.com/region-hauts-de-france/events/olfactorenbezoek-van-de-collecties-6847448",
-        "stages": [],
-        "id": 16
-    },
-    {
         "title": "LA COLLECTION TINELLE",
         "category": "rasso",
         "date": "2032-01-01",
@@ -200,6 +188,18 @@
         "lng": 2.307504,
         "description": "Proposition de spectacle pour le catalogue culturel du Loiret",
         "url": "https://openagenda.com/catalogue-culturel-du-loiret/events/la-collection-tinelle-640340",
+        "stages": [],
+        "id": 16
+    },
+    {
+        "title": "Visite olfactive des collections",
+        "category": "rasso",
+        "date": "2027-05-16",
+        "city": "Roubaix (59)",
+        "lat": 50.692168,
+        "lng": 3.167645,
+        "description": "Le 3e dimanche de chaque mois de 16h15 à 17h15, le musée La Piscine propose un itinéraire olfactif à travers les œuvres de nos collections",
+        "url": "https://openagenda.com/region-hauts-de-france/events/olfactorenbezoek-van-de-collecties-6847448",
         "stages": [],
         "id": 17
     },
@@ -336,18 +336,6 @@
         "id": 28
     },
     {
-        "title": "Le sommeil dans les collections du MusBA",
-        "category": "rasso",
-        "date": "2026-12-16",
-        "city": "Bordeaux (33)",
-        "lat": 44.837462,
-        "lng": -0.581143,
-        "description": "visite commentée autour des collections permanentes.",
-        "url": "https://openagenda.com/ville-de-bordeaux/events/visite-commentee-autour-des-collections-permanentes-1524850",
-        "stages": [],
-        "id": 29
-    },
-    {
         "title": "Le verre, au-delà de la matière. Les collections du Cirva",
         "category": "rasso",
         "date": "2026-12-06",
@@ -356,6 +344,18 @@
         "lng": 6.138608,
         "description": "Visite commentée de l'exposition",
         "url": "https://openagenda.com/coolturalia/events/le-verre-au-dela-de-la-matiere-les-collections-du-cirva-6723119",
+        "stages": [],
+        "id": 29
+    },
+    {
+        "title": "Le sommeil dans les collections du MusBA",
+        "category": "rasso",
+        "date": "2026-12-16",
+        "city": "Bordeaux (33)",
+        "lat": 44.837462,
+        "lng": -0.581143,
+        "description": "visite commentée autour des collections permanentes.",
+        "url": "https://openagenda.com/ville-de-bordeaux/events/visite-commentee-autour-des-collections-permanentes-1524850",
         "stages": [],
         "id": 30
     },
@@ -456,18 +456,6 @@
         "id": 38
     },
     {
-        "title": "Lancement de la mise en ligne des collections",
-        "category": "rasso",
-        "date": "2027-09-25",
-        "city": "Douchy-les-Mines (59)",
-        "lat": 50.300889,
-        "lng": 3.385825,
-        "description": "Le CRP/ Centre régional de la photographie Hauts-de-France célèbre le lancement de la mise en ligne de ses collections lors du vernissage de l'exposition « Donner à voir. 10.000 photographies dans du…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lancement-de-la-mise-en-ligne-des-collections",
-        "stages": [],
-        "id": 39
-    },
-    {
         "title": "S'enraciner dans nos origines, la collection de Nathalie Casabo Emprin en Ardèche verte",
         "category": "rasso",
         "date": "2027-07-12",
@@ -476,6 +464,18 @@
         "lng": 4.670284,
         "description": "S’enraciner…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/senracinerla-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
+        "stages": [],
+        "id": 39
+    },
+    {
+        "title": "Lancement de la mise en ligne des collections",
+        "category": "rasso",
+        "date": "2027-09-25",
+        "city": "Douchy-les-Mines (59)",
+        "lat": 50.300889,
+        "lng": 3.385825,
+        "description": "Le CRP/ Centre régional de la photographie Hauts-de-France célèbre le lancement de la mise en ligne de ses collections lors du vernissage de l'exposition « Donner à voir. 10.000 photographies dans du…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lancement-de-la-mise-en-ligne-des-collections",
         "stages": [],
         "id": 40
     },
