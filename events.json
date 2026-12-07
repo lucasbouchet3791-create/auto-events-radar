@@ -180,18 +180,6 @@
         "id": 15
     },
     {
-        "title": "Visite olfactive des collections",
-        "category": "rasso",
-        "date": "2027-05-16",
-        "city": "Roubaix (59)",
-        "lat": 50.692168,
-        "lng": 3.167645,
-        "description": "Le 3e dimanche de chaque mois de 16h15 à 17h15, le musée La Piscine propose un itinéraire olfactif à travers les œuvres de nos collections",
-        "url": "https://openagenda.com/region-hauts-de-france/events/olfactorenbezoek-van-de-collecties-6847448",
-        "stages": [],
-        "id": 16
-    },
-    {
         "title": "LA COLLECTION TINELLE",
         "category": "rasso",
         "date": "2032-01-01",
@@ -201,19 +189,19 @@
         "description": "Proposition de spectacle pour le catalogue culturel du Loiret",
         "url": "https://openagenda.com/catalogue-culturel-du-loiret/events/la-collection-tinelle-640340",
         "stages": [],
-        "id": 17
+        "id": 16
     },
     {
-        "title": "Présentation du livre Camera Luminaria, la collection photographique du Château d'Eau",
+        "title": "Visite olfactive des collections",
         "category": "rasso",
-        "date": "2027-01-09",
-        "city": "Toulouse (31)",
-        "lat": 43.598702,
-        "lng": 1.436919,
-        "description": "Présentation du livre Camera luminaria, la collection photographique du Château d'Eau, édité par Le Bec en l'air, avec les textes de Nathalie Boulouch. Livre édité à l'occasion du Bicentenaire de la…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/presentation-du-livre-camera-luminaria-la-collection-photographique-du-chateau-deau",
+        "date": "2027-05-16",
+        "city": "Roubaix (59)",
+        "lat": 50.692168,
+        "lng": 3.167645,
+        "description": "Le 3e dimanche de chaque mois de 16h15 à 17h15, le musée La Piscine propose un itinéraire olfactif à travers les œuvres de nos collections",
+        "url": "https://openagenda.com/region-hauts-de-france/events/olfactorenbezoek-van-de-collecties-6847448",
         "stages": [],
-        "id": 18
+        "id": 17
     },
     {
         "title": "Formes radicales : expérimentation photographique à partir des collections du Ransom Center",
@@ -224,6 +212,18 @@
         "lng": -97.741221,
         "description": "Cette exposition explore l’expérimentation photographique depuis les débuts du médium au XIXe siècle jusqu’à nos jours, mettant en lumière une dynamique d’inventions et de réinventions radicales…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/radical-forms-photographic-experimentation-from-the-ransom-centers-collections",
+        "stages": [],
+        "id": 18
+    },
+    {
+        "title": "Présentation du livre Camera Luminaria, la collection photographique du Château d'Eau",
+        "category": "rasso",
+        "date": "2027-01-09",
+        "city": "Toulouse (31)",
+        "lat": 43.598702,
+        "lng": 1.436919,
+        "description": "Présentation du livre Camera luminaria, la collection photographique du Château d'Eau, édité par Le Bec en l'air, avec les textes de Nathalie Boulouch. Livre édité à l'occasion du Bicentenaire de la…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/presentation-du-livre-camera-luminaria-la-collection-photographique-du-chateau-deau",
         "stages": [],
         "id": 19
     },
@@ -288,18 +288,6 @@
         "id": 24
     },
     {
-        "title": "Entre précision et pragmatisme: l’étude sanitaire d’une collection de négatifs souples.",
-        "category": "rasso",
-        "date": "2027-09-28",
-        "city": "Genève (12)",
-        "lat": 46.199554,
-        "lng": 6.145267,
-        "description": "Dans le cadre des cafés interactifs Memoriav & Programme Off du Bicentenaire de la Photographie",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/entre-precision-et-pragmatisme-letude-sanitaire-dune-collection-de-negatifs-souples-dans-le-cadre-des-cafes-interactifs-memoriav",
-        "stages": [],
-        "id": 25
-    },
-    {
         "title": "Empreintes de regards – Portraits d’artistes de la collection photographique de László Vass",
         "category": "rasso",
         "date": "2027-05-15",
@@ -309,19 +297,19 @@
         "description": "La collection privée de László Vass, l’une des références majeures des courants hongrois et internationaux géométriques, constructivistes et non figuratifs, est largement reconnue. En revanche, le…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/empreintes-de-regards-portraits-dartistes-de-la-collection-photographique-de-laszlo-vass",
         "stages": [],
-        "id": 26
+        "id": 25
     },
     {
-        "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #8 - Sammy Baloji",
+        "title": "Entre précision et pragmatisme: l’étude sanitaire d’une collection de négatifs souples.",
         "category": "rasso",
-        "date": "2027-03-22",
-        "city": "Saint-Denis (93)",
-        "lat": 48.945582,
-        "lng": 2.363348,
-        "description": "#8 -- Sammy Baloji - Mesurer, négocier, et se réapproprier le projet de la modernité",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heredar-colecciones-fotograficas-postcoloniales-en-mundos-africanos-6-7754883",
+        "date": "2027-09-28",
+        "city": "Genève (12)",
+        "lat": 46.199554,
+        "lng": 6.145267,
+        "description": "Dans le cadre des cafés interactifs Memoriav & Programme Off du Bicentenaire de la Photographie",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/entre-precision-et-pragmatisme-letude-sanitaire-dune-collection-de-negatifs-souples-dans-le-cadre-des-cafes-interactifs-memoriav",
         "stages": [],
-        "id": 27
+        "id": 26
     },
     {
         "title": "Visite guidée des collections du musée",
@@ -332,6 +320,18 @@
         "lng": 2.217199,
         "description": "Tous publics – Visite comprise dans le droit d’entrée du musée.",
         "url": "https://openagenda.com/test-loiret-tourinsoft/events/visite-guidee-des-collections-du-musee-9294195",
+        "stages": [],
+        "id": 27
+    },
+    {
+        "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #8 - Sammy Baloji",
+        "category": "rasso",
+        "date": "2027-03-22",
+        "city": "Saint-Denis (93)",
+        "lat": 48.945582,
+        "lng": 2.363348,
+        "description": "#8 -- Sammy Baloji - Mesurer, négocier, et se réapproprier le projet de la modernité",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heredar-colecciones-fotograficas-postcoloniales-en-mundos-africanos-6-7754883",
         "stages": [],
         "id": 28
     },
@@ -348,18 +348,6 @@
         "id": 29
     },
     {
-        "title": "Le verre, au-delà de la matière. Les collections du Cirva",
-        "category": "rasso",
-        "date": "2026-12-06",
-        "city": "Genève",
-        "lat": 46.225478,
-        "lng": 6.138608,
-        "description": "Visite commentée de l'exposition",
-        "url": "https://openagenda.com/coolturalia/events/le-verre-au-dela-de-la-matiere-les-collections-du-cirva-6723119",
-        "stages": [],
-        "id": 30
-    },
-    {
         "title": "Collection et vie de Françis Chevalier, cheminot de Morat",
         "category": "rasso",
         "date": "2027-05-02",
@@ -369,7 +357,7 @@
         "description": "Cette exposition est consacrée à la vie et à l’œuvre de Francis Chevalier (1937–2021), ancien chef de gare et formateur d’apprentis aux CFF (SBB/FFS) et membre fondateur de l’ESMC. Passionné de…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/sammlung-und-leben-von-francis-chevalier-eisenbahner-aus-murten",
         "stages": [],
-        "id": 31
+        "id": 30
     },
     {
         "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #7 - Damarice Amao",
@@ -381,7 +369,7 @@
         "description": "#7 -- Damarice Amao - \\[titre à venir\\]",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heredar-colecciones-fotograficas-postcoloniales-en-mundos-africanos-6",
         "stages": [],
-        "id": 32
+        "id": 31
     },
     {
         "title": "L’histoire de la photographie à Genève, à travers les collections de la Bibliothèque de Genève",
@@ -393,7 +381,7 @@
         "description": "Programme Off — Rendez-vous en lien avec le Bicentenaire de la Photographie",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lhistoire-de-la-photographie-a-geneve-a-travers-les-collections-de-la-bibliotheque-de-geneve-3987484",
         "stages": [],
-        "id": 33
+        "id": 32
     },
     {
         "title": "La Collection · Aude Denis, Cie Par dessus bord",
@@ -405,7 +393,7 @@
         "description": "Qu’est-ce qu’on a vraiment besoin de raconter ? Qu’est-ce qui vaut la peine d’être écrit, joué, transmis ? Avec ce spectacle, Aude Denis explore la question des héritages et de la mémoire.",
         "url": "https://openagenda.com/le-vivat/events/la-collection-aude-denis-cie-par-dessus-bord",
         "stages": [],
-        "id": 34
+        "id": 33
     },
     {
         "title": "La photographie au musée d’Orsay : un parcours inédit dans les collections",
@@ -417,7 +405,7 @@
         "description": "La photographie au musée d’Orsay : un parcours inédit dans les collections",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-3852045",
         "stages": [],
-        "id": 35
+        "id": 34
     },
     {
         "title": "Les collections photographiques françaises: histoires en devenir",
@@ -429,7 +417,7 @@
         "description": "Les Collections photographiques françaises: histoires en devenir",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/colloque-sur-les-collections-photographiques-francaises",
         "stages": [],
-        "id": 36
+        "id": 35
     },
     {
         "title": "Exposition La Gascogne de Daniel Maigné : une sélection de photographies issue de la collection départementale au Musée du paysan gascon de Toujouse",
@@ -441,7 +429,7 @@
         "description": "Exposition La Gascogne de Daniel Maigné : une sélection de photographies issue de la collection départementale",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-la-gascogne-de-daniel-maigne-une-selection-ide-photographies-issue-de-la-collection-departementale-au-musee-du-paysan-gascon-de-toujouse",
         "stages": [],
-        "id": 37
+        "id": 36
     },
     {
         "title": "S'enraciner dans le corps...La collection de Nathalie Casabo Emprin en Ardèche verte",
@@ -453,7 +441,7 @@
         "description": "Installée depuis quelques années sur les monts du Pilat, à Vanosc, où j’ai replanté mes racines, je continue de revisiter mon passé. Après l’Accroche Cœur, rétrospective de ma collection présentée au…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/laccroche-coeur",
         "stages": [],
-        "id": 38
+        "id": 37
     },
     {
         "title": "S'enraciner dans nos origines, la collection de Nathalie Casabo Emprin en Ardèche verte",
@@ -465,7 +453,7 @@
         "description": "S’enraciner…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/senracinerla-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
         "stages": [],
-        "id": 39
+        "id": 38
     },
     {
         "title": "Lancement de la mise en ligne des collections",
@@ -477,7 +465,7 @@
         "description": "Le CRP/ Centre régional de la photographie Hauts-de-France célèbre le lancement de la mise en ligne de ses collections lors du vernissage de l'exposition « Donner à voir. 10.000 photographies dans du…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lancement-de-la-mise-en-ligne-des-collections",
         "stages": [],
-        "id": 40
+        "id": 39
     },
     {
         "title": "S’enraciner dans la vie - Sida et prévention \n(S’enraciner :  La collection de Nathalie Casabo-Emprin en Ardèche verte)",
@@ -489,7 +477,7 @@
         "description": "S’enraciner dans la vie",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-senraciner-dans-la-vie-sida-et-prevention-senraciner-la-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
         "stages": [],
-        "id": 41
+        "id": 40
     },
     {
         "title": "Donner à voir. 10 000 photographies dans les collections du CRP/",
@@ -501,7 +489,7 @@
         "description": "Le CRP/ Centre régional de la photographie Hauts-de-France célèbre la photographie en ouvrant grand ses collections ! Avec la mise en ligne de l’intégralité de ses fonds le…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/donner-a-voir-10-000-photographies-dans-les-collections-du-crp",
         "stages": [],
-        "id": 42
+        "id": 41
     },
     {
         "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #6 - Camille Kaiser",
@@ -513,7 +501,7 @@
         "description": "Cycle de conférences proposé par Christine Barthe (musée du quai Branly – Jacques Chirac), Inès Boufouchk (ECPAD), Annabelle Lacour (musée du quai Branly – Jacques Chirac), Marian Nur Goni Paris 8), …",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heriter-collections-photographiques-postcoloniales-en-mondes-africains-6",
         "stages": [],
-        "id": 43
+        "id": 42
     },
     {
         "title": "Présentation d'une collection d'appareils photo du 19 et 20e siècle fabriquée en France.",
@@ -525,7 +513,7 @@
         "description": "Arnaud saudax, est un collectionneur d'appareils photo qui a consacré sa vie à collecter les marques françaises. Pour le bicentenaire, il exposera environ une centaine de pièces, dont certaines très…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/presentation-dune-collection-dappareils-photo-du-19-et-20e-siecle-fabriquee-en-france",
         "stages": [],
-        "id": 44
+        "id": 43
     },
     {
         "title": "S'enraciner dans l'Etre Nature, la collection de Nathalie Casabo Emprin en Ardèche verte",
@@ -536,6 +524,18 @@
         "lng": 4.669727,
         "description": "S’enraciner dans l’Etre Nature",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/senracinerla-collection-de-nathalie-casabo-emprin-en-ardeche-verte-8921409",
+        "stages": [],
+        "id": 44
+    },
+    {
+        "title": "Le verre, au-delà de la matière. Les collections du Cirva",
+        "category": "rasso",
+        "date": "2027-01-03",
+        "city": "Genève",
+        "lat": 46.225478,
+        "lng": 6.138608,
+        "description": "Visite commentée de l'exposition",
+        "url": "https://openagenda.com/coolturalia/events/le-verre-au-dela-de-la-matiere-les-collections-du-cirva-2176218",
         "stages": [],
         "id": 45
     },
