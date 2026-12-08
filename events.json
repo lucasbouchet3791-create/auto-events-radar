@@ -180,18 +180,6 @@
         "id": 15
     },
     {
-        "title": "LA COLLECTION TINELLE",
-        "category": "rasso",
-        "date": "2032-01-01",
-        "city": null,
-        "lat": 47.913872,
-        "lng": 2.307504,
-        "description": "Proposition de spectacle pour le catalogue culturel du Loiret",
-        "url": "https://openagenda.com/catalogue-culturel-du-loiret/events/la-collection-tinelle-640340",
-        "stages": [],
-        "id": 16
-    },
-    {
         "title": "Visite olfactive des collections",
         "category": "rasso",
         "date": "2027-05-16",
@@ -200,6 +188,18 @@
         "lng": 3.167645,
         "description": "Le 3e dimanche de chaque mois de 16h15 à 17h15, le musée La Piscine propose un itinéraire olfactif à travers les œuvres de nos collections",
         "url": "https://openagenda.com/region-hauts-de-france/events/olfactorenbezoek-van-de-collecties-6847448",
+        "stages": [],
+        "id": 16
+    },
+    {
+        "title": "LA COLLECTION TINELLE",
+        "category": "rasso",
+        "date": "2032-01-01",
+        "city": null,
+        "lat": 47.913872,
+        "lng": 2.307504,
+        "description": "Proposition de spectacle pour le catalogue culturel du Loiret",
+        "url": "https://openagenda.com/catalogue-culturel-du-loiret/events/la-collection-tinelle-640340",
         "stages": [],
         "id": 17
     },
@@ -348,18 +348,6 @@
         "id": 29
     },
     {
-        "title": "Collection et vie de Françis Chevalier, cheminot de Morat",
-        "category": "rasso",
-        "date": "2027-05-02",
-        "city": "Morat (32)",
-        "lat": 46.923839,
-        "lng": 7.112396,
-        "description": "Cette exposition est consacrée à la vie et à l’œuvre de Francis Chevalier (1937–2021), ancien chef de gare et formateur d’apprentis aux CFF (SBB/FFS) et membre fondateur de l’ESMC. Passionné de…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/sammlung-und-leben-von-francis-chevalier-eisenbahner-aus-murten",
-        "stages": [],
-        "id": 30
-    },
-    {
         "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #7 - Damarice Amao",
         "category": "rasso",
         "date": "2027-03-08",
@@ -369,7 +357,7 @@
         "description": "#7 -- Damarice Amao - \\[titre à venir\\]",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heredar-colecciones-fotograficas-postcoloniales-en-mundos-africanos-6",
         "stages": [],
-        "id": 31
+        "id": 30
     },
     {
         "title": "L’histoire de la photographie à Genève, à travers les collections de la Bibliothèque de Genève",
@@ -380,6 +368,18 @@
         "lng": 6.145267,
         "description": "Programme Off — Rendez-vous en lien avec le Bicentenaire de la Photographie",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lhistoire-de-la-photographie-a-geneve-a-travers-les-collections-de-la-bibliotheque-de-geneve-3987484",
+        "stages": [],
+        "id": 31
+    },
+    {
+        "title": "Collection et vie de Françis Chevalier, cheminot de Morat",
+        "category": "rasso",
+        "date": "2027-05-02",
+        "city": "Morat (32)",
+        "lat": 46.923839,
+        "lng": 7.112396,
+        "description": "Cette exposition est consacrée à la vie et à l’œuvre de Francis Chevalier (1937–2021), ancien chef de gare et formateur d’apprentis aux CFF (SBB/FFS) et membre fondateur de l’ESMC. Passionné de…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/sammlung-und-leben-von-francis-chevalier-eisenbahner-aus-murten",
         "stages": [],
         "id": 32
     },
@@ -600,18 +600,6 @@
         "id": 50
     },
     {
-        "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #4 - Amandine Nana",
-        "category": "rasso",
-        "date": "2026-12-07",
-        "city": "Saint-Denis (93)",
-        "lat": 48.945582,
-        "lng": 2.363348,
-        "description": "Cycle de conférences proposé par Christine Barthe (musée du quai Branly – Jacques Chirac), Inès Boufouchk (ECPAD), Annabelle Lacour (musée du quai Branly – Jacques Chirac), Marian Nur Goni Paris 8), …",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heriter-collections-photographiques-postcoloniales-en-mondes-africains-4",
-        "stages": [],
-        "id": 51
-    },
-    {
         "title": "Visite commentée du dimanche de l'exposition collective Réinventer la photographie #2",
         "category": "rasso",
         "date": "2027-04-25",
@@ -621,7 +609,7 @@
         "description": "Visite commentée gratuite de l'exposition collective Réinventer la photographie #2",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-du-dimanche-de-lexposition-collective-reinventer-la-photographie-2",
         "stages": [],
-        "id": 52
+        "id": 51
     },
     {
         "title": "Réinventer la photographie #1, exposition collective.",
@@ -633,7 +621,7 @@
         "description": "Réinventer la photographie, est une exposition collective articulant les travaux issus des 15 projets lauréats de la Commande photographique nationale confiée par le ministère de la Culture au…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-collective-reinventer-la-photographie-1",
         "stages": [],
-        "id": 53
+        "id": 52
     },
     {
         "title": "Visite commentée du dimanche de l'exposition collective Réinventer la photographie #1",
@@ -644,6 +632,18 @@
         "lng": 2.606385,
         "description": "Visite commentée gratuite de l'exposition collective Réinventer la photographie #1",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-du-dimanche-de-lexposition-collective-reinventer-la-photographie-1",
+        "stages": [],
+        "id": 53
+    },
+    {
+        "title": "Visite commentée pour les groupes de l'exposition collective Réinventer la photographie #1",
+        "category": "rasso",
+        "date": "2027-02-02",
+        "city": "Pontault-Combault (77)",
+        "lat": 48.801484,
+        "lng": 2.606385,
+        "description": "Adaptée au niveau, à la nature de votre groupe et aux objectifs pédagogiques que vous poursuivez, ces visites prennent la forme d'un échange autour des oeuvres. Elles s'appuient sur l'apprentissage à…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-de-lexposition-collective-reinventer-la-photographie-1",
         "stages": [],
         "id": 54
     },
@@ -660,18 +660,6 @@
         "id": 55
     },
     {
-        "title": "Visite commentée pour les groupes de l'exposition collective Réinventer la photographie #1",
-        "category": "rasso",
-        "date": "2027-02-02",
-        "city": "Pontault-Combault (77)",
-        "lat": 48.801484,
-        "lng": 2.606385,
-        "description": "Adaptée au niveau, à la nature de votre groupe et aux objectifs pédagogiques que vous poursuivez, ces visites prennent la forme d'un échange autour des oeuvres. Elles s'appuient sur l'apprentissage à…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-de-lexposition-collective-reinventer-la-photographie-1",
-        "stages": [],
-        "id": 56
-    },
-    {
         "title": "Exposition collective Sécantes #2",
         "category": "rasso",
         "date": "2027-09-10",
@@ -680,6 +668,18 @@
         "lng": 2.412841,
         "description": "Sécantes est une exposition collective réunissant cinq artistes du collectif Diamètre 15 Montreuil — Celia Boulesteix, Flavie L.T, Julie Laporte, Bérénice Lefebvre et Léa Rivera Hadjes — ainsi que la…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-collective-secantes-6050728",
+        "stages": [],
+        "id": 56
+    },
+    {
+        "title": "Collecte d'archives photographiques",
+        "category": "rasso",
+        "date": "2027-02-07",
+        "city": "Bar-le-Duc (55)",
+        "lat": 48.757846,
+        "lng": 5.156365,
+        "description": "A l'occasion de l'exposition « Les Archives sortent des clichés ! » , les Archives de la Meuse collectent des fonds photographiques privées dans le but de proposer de nouvelles sources aux chercheurs…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/collecte-darchives-photographiques",
         "stages": [],
         "id": 57
     }
