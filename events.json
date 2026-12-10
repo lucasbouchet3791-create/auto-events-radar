@@ -216,18 +216,6 @@
         "id": 18
     },
     {
-        "title": "Soirée TCG (jeux de cartes à collectionner)",
-        "category": "rasso",
-        "date": "2026-12-18",
-        "city": "Hazebrouck (59)",
-        "lat": 50.721227,
-        "lng": 2.534223,
-        "description": "Vous voulez découvrir des univers surprenants ? Venez vous initier aux TCG à 17h à la médiathèque ! Et si vous êtes déjà un amateur, prouvez le au tournoi à 19h !",
-        "url": "https://openagenda.com/ville-dhazebrouck/events/soiree-tcg-jeux-de-cartes-a-collectionner",
-        "stages": [],
-        "id": 19
-    },
-    {
         "title": "Quel chantier ! Les collections photographiques du musée de Carnac en pleine effervescence.",
         "category": "rasso",
         "date": "2027-07-05",
@@ -236,6 +224,18 @@
         "lng": -3.078458,
         "description": "Visites courtes et interactives au cours de la journée (horaires variables) par un médiateur. Anecdotes, manipulations et infos-clés pour sensibiliser les publics à la conservation des collections et…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/quel-chantier-les-collections-photographiques-du-musee-de-carnac-en-pleine-effervescence",
+        "stages": [],
+        "id": 19
+    },
+    {
+        "title": "Soirée TCG (jeux de cartes à collectionner)",
+        "category": "rasso",
+        "date": "2026-12-18",
+        "city": "Hazebrouck (59)",
+        "lat": 50.721227,
+        "lng": 2.534223,
+        "description": "Vous voulez découvrir des univers surprenants ? Venez vous initier aux TCG à 17h à la médiathèque ! Et si vous êtes déjà un amateur, prouvez le au tournoi à 19h !",
+        "url": "https://openagenda.com/ville-dhazebrouck/events/soiree-tcg-jeux-de-cartes-a-collectionner",
         "stages": [],
         "id": 20
     },
@@ -288,18 +288,6 @@
         "id": 24
     },
     {
-        "title": "Empreintes de regards – Portraits d’artistes de la collection photographique de László Vass",
-        "category": "rasso",
-        "date": "2027-05-15",
-        "city": "Veszprém (82)",
-        "lat": 47.095013,
-        "lng": 17.904914,
-        "description": "La collection privée de László Vass, l’une des références majeures des courants hongrois et internationaux géométriques, constructivistes et non figuratifs, est largement reconnue. En revanche, le…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/empreintes-de-regards-portraits-dartistes-de-la-collection-photographique-de-laszlo-vass",
-        "stages": [],
-        "id": 25
-    },
-    {
         "title": "Entre précision et pragmatisme: l’étude sanitaire d’une collection de négatifs souples.",
         "category": "rasso",
         "date": "2027-09-28",
@@ -308,6 +296,18 @@
         "lng": 6.145267,
         "description": "Dans le cadre des cafés interactifs Memoriav & Programme Off du Bicentenaire de la Photographie",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/entre-precision-et-pragmatisme-letude-sanitaire-dune-collection-de-negatifs-souples-dans-le-cadre-des-cafes-interactifs-memoriav",
+        "stages": [],
+        "id": 25
+    },
+    {
+        "title": "Empreintes de regards – Portraits d’artistes de la collection photographique de László Vass",
+        "category": "rasso",
+        "date": "2027-05-15",
+        "city": "Veszprém (82)",
+        "lat": 47.095013,
+        "lng": 17.904914,
+        "description": "La collection privée de László Vass, l’une des références majeures des courants hongrois et internationaux géométriques, constructivistes et non figuratifs, est largement reconnue. En revanche, le…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/empreintes-de-regards-portraits-dartistes-de-la-collection-photographique-de-laszlo-vass",
         "stages": [],
         "id": 26
     },
@@ -360,18 +360,6 @@
         "id": 30
     },
     {
-        "title": "L’histoire de la photographie à Genève, à travers les collections de la Bibliothèque de Genève",
-        "category": "rasso",
-        "date": "2027-09-23",
-        "city": "Genève (12)",
-        "lat": 46.199554,
-        "lng": 6.145267,
-        "description": "Programme Off — Rendez-vous en lien avec le Bicentenaire de la Photographie",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lhistoire-de-la-photographie-a-geneve-a-travers-les-collections-de-la-bibliotheque-de-geneve-3987484",
-        "stages": [],
-        "id": 31
-    },
-    {
         "title": "Collection et vie de Françis Chevalier, cheminot de Morat",
         "category": "rasso",
         "date": "2027-05-02",
@@ -380,6 +368,18 @@
         "lng": 7.112396,
         "description": "Cette exposition est consacrée à la vie et à l’œuvre de Francis Chevalier (1937–2021), ancien chef de gare et formateur d’apprentis aux CFF (SBB/FFS) et membre fondateur de l’ESMC. Passionné de…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/sammlung-und-leben-von-francis-chevalier-eisenbahner-aus-murten",
+        "stages": [],
+        "id": 31
+    },
+    {
+        "title": "L’histoire de la photographie à Genève, à travers les collections de la Bibliothèque de Genève",
+        "category": "rasso",
+        "date": "2027-09-23",
+        "city": "Genève (12)",
+        "lat": 46.199554,
+        "lng": 6.145267,
+        "description": "Programme Off — Rendez-vous en lien avec le Bicentenaire de la Photographie",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lhistoire-de-la-photographie-a-geneve-a-travers-les-collections-de-la-bibliotheque-de-geneve-3987484",
         "stages": [],
         "id": 32
     },
@@ -540,18 +540,6 @@
         "id": 45
     },
     {
-        "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #5 - Margaux Lavernhe",
-        "category": "rasso",
-        "date": "2027-01-25",
-        "city": "Saint-Denis (93)",
-        "lat": 48.945582,
-        "lng": 2.363348,
-        "description": "Cycle de conférences proposé par Christine Barthe (musée du quai Branly – Jacques Chirac), Inès Boufouchk (ECPAD), Annabelle Lacour (musée du quai Branly – Jacques Chirac), Marian Nur Goni Paris 8), …",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heriter-collections-photographiques-postcoloniales-en-mondes-africains-5",
-        "stages": [],
-        "id": 46
-    },
-    {
         "title": "Exposition GRAND ANGLE - Dialogue entre les collections du musée des Beaux-Arts d’Agen et les photographies du Frac MÉCA",
         "category": "rasso",
         "date": "2027-02-04",
@@ -560,6 +548,18 @@
         "lng": 0.61413,
         "description": "L’exposition réunit des oeuvres des collections du musée des Beaux-Arts d’Agen, mises en résonance avec des photographies issues de la collection du Frac Nouvelle-Aquitaine MÉCA, dans le cadre d’une…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-grand-angle-dialogue-entre-les-collections-du-musee-des-beaux-arts-dagen-et-les-photographies-du-frac-meca",
+        "stages": [],
+        "id": 46
+    },
+    {
+        "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #5 - Margaux Lavernhe",
+        "category": "rasso",
+        "date": "2027-01-25",
+        "city": "Saint-Denis (93)",
+        "lat": 48.945582,
+        "lng": 2.363348,
+        "description": "Cycle de conférences proposé par Christine Barthe (musée du quai Branly – Jacques Chirac), Inès Boufouchk (ECPAD), Annabelle Lacour (musée du quai Branly – Jacques Chirac), Marian Nur Goni Paris 8), …",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heriter-collections-photographiques-postcoloniales-en-mondes-africains-5",
         "stages": [],
         "id": 47
     },
@@ -648,18 +648,6 @@
         "id": 54
     },
     {
-        "title": "Visite commentée pour les groupes de l'exposition collective Réinventer la photographie #1",
-        "category": "rasso",
-        "date": "2027-02-02",
-        "city": "Pontault-Combault (77)",
-        "lat": 48.801484,
-        "lng": 2.606385,
-        "description": "Adaptée au niveau, à la nature de votre groupe et aux objectifs pédagogiques que vous poursuivez, ces visites prennent la forme d'un échange autour des oeuvres. Elles s'appuient sur l'apprentissage à…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-de-lexposition-collective-reinventer-la-photographie-1",
-        "stages": [],
-        "id": 55
-    },
-    {
         "title": "Exposition collective - Comme une forme commune",
         "category": "rasso",
         "date": "2027-03-08",
@@ -668,6 +656,18 @@
         "lng": 3.876734,
         "description": "Créé en mai 2020, le Collectif Hors Format réunit, aujourd’hui, huit photojournalistes et photographes documentaires : Victorine Alisse, Philémon Barbier, Audrey Delaporte, Léo Keler, Paul Lemaire…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-collective-comme-une-forme-commune",
+        "stages": [],
+        "id": 55
+    },
+    {
+        "title": "Visite commentée pour les groupes de l'exposition collective Réinventer la photographie #1",
+        "category": "rasso",
+        "date": "2027-02-02",
+        "city": "Pontault-Combault (77)",
+        "lat": 48.801484,
+        "lng": 2.606385,
+        "description": "Adaptée au niveau, à la nature de votre groupe et aux objectifs pédagogiques que vous poursuivez, ces visites prennent la forme d'un échange autour des oeuvres. Elles s'appuient sur l'apprentissage à…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-de-lexposition-collective-reinventer-la-photographie-1",
         "stages": [],
         "id": 56
     },
