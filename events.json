@@ -48,18 +48,6 @@
         "id": 4
     },
     {
-        "title": "Rallye créa : Pour faire émerger vos idées et lancez votre projet",
-        "category": "rallye",
-        "date": "2026-12-10",
-        "city": "Perpignan (66)",
-        "lat": 42.690102,
-        "lng": 2.871498,
-        "description": "Dans le cadre de la semaine Restart, nous avons le plaisir de vous inviter à participer à notre \"Rallye Créa\".",
-        "url": "https://openagenda.com/francetravail/events/rallye-crea-pour-faire-emerger-vos-idees-et-lancez-votre-projet-7824924",
-        "stages": [],
-        "id": 5
-    },
-    {
         "title": "Dans l'oeil du photographe, rallye photo dans la ville",
         "category": "rallye",
         "date": "2027-06-09",
@@ -69,7 +57,7 @@
         "description": "Ce rallye photo invite les participants à arpenter les rues de Cannes afin d'identifier les emplacements autrefois occupés par des édifices aujourd'hui disparus.",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/dans-loeil-du-photographe-rallye-photo-dans-la-ville",
         "stages": [],
-        "id": 6
+        "id": 5
     },
     {
         "title": "Ági Vedres: Présence voyageuse dans le temps\nExposition rétrospective",
@@ -81,7 +69,7 @@
         "description": "Les photographies d’Ági Vedres ne se contentent pas de capturer : elles dévoilent. À partir de la lumière, du temps et de la perception, elles construisent une réalité flottante, intemporelle. Ses…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/agi-vedres-presence-voyageuse-dans-le-temps-exposition-retrospective",
         "stages": [],
-        "id": 7
+        "id": 6
     },
     {
         "title": "Année 2026 en sciences : la rétrospective",
@@ -93,7 +81,7 @@
         "description": "Retour sur les événements scientifiques qui ont marqué l’année 2026",
         "url": "https://openagenda.com/echosciences/events/annee-2026-en-sciences-la-retrospective-3329775",
         "stages": [],
-        "id": 8
+        "id": 7
     },
     {
         "title": "Lucien Clergue  : Une rétrospective",
@@ -105,7 +93,7 @@
         "description": "Cette grande rétrospective consacrée à Lucien Clergue inscrit définitivement son nom dans le panthéon de la photographie du XXᵉ siècle. Après l'hommage solennel du Grand Palais en 2015, cette pour la…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lucien-clergue-titre-exposition",
         "stages": [],
-        "id": 9
+        "id": 8
     },
     {
         "title": "Exposition rétrospective : Regards",
@@ -117,7 +105,7 @@
         "description": "Du 9 janvier au 6 février 2027, l’Espace culturel de Châtillon-sur-Loire accueille une exposition rétrospective consacrée à Daniel Girard, intitulée « Regards ». Cette exposition invite les visiteu...",
         "url": "https://openagenda.com/test-loiret-tourinsoft/events/exposition-retrospective-regards-3581876",
         "stages": [],
-        "id": 10
+        "id": 9
     },
     {
         "title": "Rétrospective Rajak Ohanian",
@@ -129,7 +117,7 @@
         "description": "L'exposition rétrospective de Rajak Ohanian (1933–2023) présente un vaste parcours à travers son œuvre photographique au siège du Parti communiste français, place du Colonel-Fabien à Paris.",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/retrospective-rajak-ohanian",
         "stages": [],
-        "id": 11
+        "id": 10
     },
     {
         "title": "Eva Besnyö — Rétrospective (titre de travail)",
@@ -141,7 +129,7 @@
         "description": "Présentée dans le cadre de la 58e édition des Rencontres d’Arles, cette exposition originale est actuellement en cours de conception. Le contenu ainsi que la note d’intention curatoriale sont à et  …",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/eva-besnyo-retrospective-titre-de-travail",
         "stages": [],
-        "id": 12
+        "id": 11
     },
     {
         "title": "RÉTRO PRIVATE Winter Edition",
@@ -153,7 +141,7 @@
         "description": "🎄✨ **RETRO PRIVATE – WINTER EDITION** ✨🎄 Après le **SOLD OUT de la première édition**, la Retro Private revient pour une nouvelle nuit d’exception au cœur d’un lieu unique à Hazebrouck. 🖤 📍…",
         "url": "https://openagenda.com/shotgun/events/retro-private-winter-edition",
         "stages": [],
-        "id": 13
+        "id": 12
     },
     {
         "title": "Visite des collections universitaires",
@@ -165,7 +153,7 @@
         "description": "Découverte des collections patrimoniales de l'Université de Rennes",
         "url": "https://openagenda.com/echosciences/events/visite-du-printemps",
         "stages": [],
-        "id": 14
+        "id": 13
     },
     {
         "title": "LA COLLECTION TINELLE",
@@ -177,7 +165,7 @@
         "description": "Proposition de spectacle pour le catalogue culturel du Loiret",
         "url": "https://openagenda.com/catalogue-culturel-du-loiret/events/la-collection-tinelle-640340",
         "stages": [],
-        "id": 15
+        "id": 14
     },
     {
         "title": "Visite olfactive des collections",
@@ -189,7 +177,7 @@
         "description": "Le 3e dimanche de chaque mois de 16h15 à 17h15, le musée La Piscine propose un itinéraire olfactif à travers les œuvres de nos collections",
         "url": "https://openagenda.com/region-hauts-de-france/events/olfactorenbezoek-van-de-collecties-6847448",
         "stages": [],
-        "id": 16
+        "id": 15
     },
     {
         "title": "Présentation du livre Camera Luminaria, la collection photographique du Château d'Eau",
@@ -201,7 +189,7 @@
         "description": "Présentation du livre Camera luminaria, la collection photographique du Château d'Eau, édité par Le Bec en l'air, avec les textes de Nathalie Boulouch. Livre édité à l'occasion du Bicentenaire de la…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/presentation-du-livre-camera-luminaria-la-collection-photographique-du-chateau-deau",
         "stages": [],
-        "id": 17
+        "id": 16
     },
     {
         "title": "Formes radicales : expérimentation photographique à partir des collections du Ransom Center",
@@ -213,7 +201,7 @@
         "description": "Cette exposition explore l’expérimentation photographique depuis les débuts du médium au XIXe siècle jusqu’à nos jours, mettant en lumière une dynamique d’inventions et de réinventions radicales…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/radical-forms-photographic-experimentation-from-the-ransom-centers-collections",
         "stages": [],
-        "id": 18
+        "id": 17
     },
     {
         "title": "Quel chantier ! Les collections photographiques du musée de Carnac en pleine effervescence.",
@@ -225,7 +213,7 @@
         "description": "Visites courtes et interactives au cours de la journée (horaires variables) par un médiateur. Anecdotes, manipulations et infos-clés pour sensibiliser les publics à la conservation des collections et…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/quel-chantier-les-collections-photographiques-du-musee-de-carnac-en-pleine-effervescence",
         "stages": [],
-        "id": 19
+        "id": 18
     },
     {
         "title": "Soirée TCG (jeux de cartes à collectionner)",
@@ -237,7 +225,7 @@
         "description": "Vous voulez découvrir des univers surprenants ? Venez vous initier aux TCG à 17h à la médiathèque ! Et si vous êtes déjà un amateur, prouvez le au tournoi à 19h !",
         "url": "https://openagenda.com/ville-dhazebrouck/events/soiree-tcg-jeux-de-cartes-a-collectionner",
         "stages": [],
-        "id": 20
+        "id": 19
     },
     {
         "title": "Voyage à travers les collections photographiques du Musée Louis-Philippe",
@@ -249,7 +237,7 @@
         "description": "Le Musée Louis-Philippe propose une exposition temporaire autour d’un fonds encore méconnu de ses collections : la photographie.",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/voyage-a-travers-les-collections-photographiques-du-musee-louis-philippe",
         "stages": [],
-        "id": 21
+        "id": 20
     },
     {
         "title": "L’affiche d’exposition à Genève: la collection du MAH",
@@ -261,7 +249,7 @@
         "description": "Quand l’affiche devient la vitrine de la vie artistique genevoise",
         "url": "https://openagenda.com/coolturalia/events/laffiche-dexposition-a-geneve-la-collection-du-mah",
         "stages": [],
-        "id": 22
+        "id": 21
     },
     {
         "title": "Lancement Collection Fléchette 5 ANS",
@@ -273,7 +261,7 @@
         "description": "Fléchette est une collection de livres où dialoguent les images des Archives de la Planète (1909-1931) – vaste projet documentaire qui constituent à ce jour le socle des collections du musée – avec à…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lancement-collection-flechette-5-ans",
         "stages": [],
-        "id": 23
+        "id": 22
     },
     {
         "title": "S'enraciner dans la Nature de l'Etre, la collection de Nathalie Casabo Emprin en Ardèche verte",
@@ -284,6 +272,18 @@
         "lng": 4.694304,
         "description": "S’enraciner dans la Nature de l’Etre",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/senracinerla-collection-de-nathalie-casabo-emprin-en-ardeche-verte-4962514",
+        "stages": [],
+        "id": 23
+    },
+    {
+        "title": "Empreintes de regards – Portraits d’artistes de la collection photographique de László Vass",
+        "category": "rasso",
+        "date": "2027-05-15",
+        "city": "Veszprém (82)",
+        "lat": 47.095013,
+        "lng": 17.904914,
+        "description": "La collection privée de László Vass, l’une des références majeures des courants hongrois et internationaux géométriques, constructivistes et non figuratifs, est largement reconnue. En revanche, le…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/empreintes-de-regards-portraits-dartistes-de-la-collection-photographique-de-laszlo-vass",
         "stages": [],
         "id": 24
     },
@@ -300,18 +300,6 @@
         "id": 25
     },
     {
-        "title": "Empreintes de regards – Portraits d’artistes de la collection photographique de László Vass",
-        "category": "rasso",
-        "date": "2027-05-15",
-        "city": "Veszprém (82)",
-        "lat": 47.095013,
-        "lng": 17.904914,
-        "description": "La collection privée de László Vass, l’une des références majeures des courants hongrois et internationaux géométriques, constructivistes et non figuratifs, est largement reconnue. En revanche, le…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/empreintes-de-regards-portraits-dartistes-de-la-collection-photographique-de-laszlo-vass",
-        "stages": [],
-        "id": 26
-    },
-    {
         "title": "Visite guidée des collections du musée",
         "category": "rasso",
         "date": "2026-12-24",
@@ -321,7 +309,7 @@
         "description": "Tous publics – Visite comprise dans le droit d’entrée du musée.",
         "url": "https://openagenda.com/test-loiret-tourinsoft/events/visite-guidee-des-collections-du-musee-9294195",
         "stages": [],
-        "id": 27
+        "id": 26
     },
     {
         "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #8 - Sammy Baloji",
@@ -333,7 +321,7 @@
         "description": "#8 -- Sammy Baloji - Mesurer, négocier, et se réapproprier le projet de la modernité",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heredar-colecciones-fotograficas-postcoloniales-en-mundos-africanos-6-7754883",
         "stages": [],
-        "id": 28
+        "id": 27
     },
     {
         "title": "Le sommeil dans les collections du MusBA",
@@ -345,7 +333,7 @@
         "description": "visite commentée autour des collections permanentes.",
         "url": "https://openagenda.com/ville-de-bordeaux/events/visite-commentee-autour-des-collections-permanentes-1524850",
         "stages": [],
-        "id": 29
+        "id": 28
     },
     {
         "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #7 - Damarice Amao",
@@ -356,6 +344,18 @@
         "lng": 2.363348,
         "description": "#7 -- Damarice Amao - \\[titre à venir\\]",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heredar-colecciones-fotograficas-postcoloniales-en-mundos-africanos-6",
+        "stages": [],
+        "id": 29
+    },
+    {
+        "title": "L’histoire de la photographie à Genève, à travers les collections de la Bibliothèque de Genève",
+        "category": "rasso",
+        "date": "2027-09-23",
+        "city": "Genève (12)",
+        "lat": 46.199554,
+        "lng": 6.145267,
+        "description": "Programme Off — Rendez-vous en lien avec le Bicentenaire de la Photographie",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lhistoire-de-la-photographie-a-geneve-a-travers-les-collections-de-la-bibliotheque-de-geneve-3987484",
         "stages": [],
         "id": 30
     },
@@ -372,18 +372,6 @@
         "id": 31
     },
     {
-        "title": "L’histoire de la photographie à Genève, à travers les collections de la Bibliothèque de Genève",
-        "category": "rasso",
-        "date": "2027-09-23",
-        "city": "Genève (12)",
-        "lat": 46.199554,
-        "lng": 6.145267,
-        "description": "Programme Off — Rendez-vous en lien avec le Bicentenaire de la Photographie",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lhistoire-de-la-photographie-a-geneve-a-travers-les-collections-de-la-bibliotheque-de-geneve-3987484",
-        "stages": [],
-        "id": 32
-    },
-    {
         "title": "La Collection · Aude Denis, Cie Par dessus bord",
         "category": "rasso",
         "date": "2027-01-23",
@@ -392,6 +380,18 @@
         "lng": 2.883865,
         "description": "Qu’est-ce qu’on a vraiment besoin de raconter ? Qu’est-ce qui vaut la peine d’être écrit, joué, transmis ? Avec ce spectacle, Aude Denis explore la question des héritages et de la mémoire.",
         "url": "https://openagenda.com/le-vivat/events/la-collection-aude-denis-cie-par-dessus-bord",
+        "stages": [],
+        "id": 32
+    },
+    {
+        "title": "CONFERENCE La Grèce antique par les monnaies, plongée dans les collections du Cabinet des Monnaies et Médailles de Marseille",
+        "category": "rasso",
+        "date": "2027-02-10",
+        "city": "Marseille (13)",
+        "lat": 43.298972,
+        "lng": 5.37669,
+        "description": "Événement des bibliothèques de Marseille",
+        "url": "https://openagenda.com/bibliotheques-de-marseille/events/conference-la-grece-antique-par-les-monnaies-plongee-dans-les-collections-du-cabinet-des-monnaies-et-medailles-de-marseille",
         "stages": [],
         "id": 33
     },
@@ -540,18 +540,6 @@
         "id": 45
     },
     {
-        "title": "Exposition GRAND ANGLE - Dialogue entre les collections du musée des Beaux-Arts d’Agen et les photographies du Frac MÉCA",
-        "category": "rasso",
-        "date": "2027-02-04",
-        "city": "Agen (47)",
-        "lat": 44.203034,
-        "lng": 0.61413,
-        "description": "L’exposition réunit des oeuvres des collections du musée des Beaux-Arts d’Agen, mises en résonance avec des photographies issues de la collection du Frac Nouvelle-Aquitaine MÉCA, dans le cadre d’une…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-grand-angle-dialogue-entre-les-collections-du-musee-des-beaux-arts-dagen-et-les-photographies-du-frac-meca",
-        "stages": [],
-        "id": 46
-    },
-    {
         "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #5 - Margaux Lavernhe",
         "category": "rasso",
         "date": "2027-01-25",
@@ -560,6 +548,18 @@
         "lng": 2.363348,
         "description": "Cycle de conférences proposé par Christine Barthe (musée du quai Branly – Jacques Chirac), Inès Boufouchk (ECPAD), Annabelle Lacour (musée du quai Branly – Jacques Chirac), Marian Nur Goni Paris 8), …",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heriter-collections-photographiques-postcoloniales-en-mondes-africains-5",
+        "stages": [],
+        "id": 46
+    },
+    {
+        "title": "Exposition GRAND ANGLE - Dialogue entre les collections du musée des Beaux-Arts d’Agen et les photographies du Frac MÉCA",
+        "category": "rasso",
+        "date": "2027-02-04",
+        "city": "Agen (47)",
+        "lat": 44.203034,
+        "lng": 0.61413,
+        "description": "L’exposition réunit des oeuvres des collections du musée des Beaux-Arts d’Agen, mises en résonance avec des photographies issues de la collection du Frac Nouvelle-Aquitaine MÉCA, dans le cadre d’une…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-grand-angle-dialogue-entre-les-collections-du-musee-des-beaux-arts-dagen-et-les-photographies-du-frac-meca",
         "stages": [],
         "id": 47
     },
@@ -648,18 +648,6 @@
         "id": 54
     },
     {
-        "title": "Exposition collective - Comme une forme commune",
-        "category": "rasso",
-        "date": "2027-03-08",
-        "city": "Montpellier",
-        "lat": 43.611242,
-        "lng": 3.876734,
-        "description": "Créé en mai 2020, le Collectif Hors Format réunit, aujourd’hui, huit photojournalistes et photographes documentaires : Victorine Alisse, Philémon Barbier, Audrey Delaporte, Léo Keler, Paul Lemaire…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-collective-comme-une-forme-commune",
-        "stages": [],
-        "id": 55
-    },
-    {
         "title": "Visite commentée pour les groupes de l'exposition collective Réinventer la photographie #1",
         "category": "rasso",
         "date": "2027-02-02",
@@ -668,6 +656,18 @@
         "lng": 2.606385,
         "description": "Adaptée au niveau, à la nature de votre groupe et aux objectifs pédagogiques que vous poursuivez, ces visites prennent la forme d'un échange autour des oeuvres. Elles s'appuient sur l'apprentissage à…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-de-lexposition-collective-reinventer-la-photographie-1",
+        "stages": [],
+        "id": 55
+    },
+    {
+        "title": "Exposition collective - Comme une forme commune",
+        "category": "rasso",
+        "date": "2027-03-08",
+        "city": "Montpellier",
+        "lat": 43.611242,
+        "lng": 3.876734,
+        "description": "Créé en mai 2020, le Collectif Hors Format réunit, aujourd’hui, huit photojournalistes et photographes documentaires : Victorine Alisse, Philémon Barbier, Audrey Delaporte, Léo Keler, Paul Lemaire…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-collective-comme-une-forme-commune",
         "stages": [],
         "id": 56
     },
