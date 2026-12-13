@@ -348,6 +348,18 @@
         "id": 29
     },
     {
+        "title": "L’histoire de la photographie à Genève, à travers les collections de la Bibliothèque de Genève",
+        "category": "rasso",
+        "date": "2027-09-23",
+        "city": "Genève (12)",
+        "lat": 46.199554,
+        "lng": 6.145267,
+        "description": "Programme Off — Rendez-vous en lien avec le Bicentenaire de la Photographie",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lhistoire-de-la-photographie-a-geneve-a-travers-les-collections-de-la-bibliotheque-de-geneve-3987484",
+        "stages": [],
+        "id": 30
+    },
+    {
         "title": "Collection et vie de Françis Chevalier, cheminot de Morat",
         "category": "rasso",
         "date": "2027-05-02",
@@ -357,7 +369,7 @@
         "description": "Cette exposition est consacrée à la vie et à l’œuvre de Francis Chevalier (1937–2021), ancien chef de gare et formateur d’apprentis aux CFF (SBB/FFS) et membre fondateur de l’ESMC. Passionné de…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/sammlung-und-leben-von-francis-chevalier-eisenbahner-aus-murten",
         "stages": [],
-        "id": 30
+        "id": 31
     },
     {
         "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #7 - Damarice Amao",
@@ -368,18 +380,6 @@
         "lng": 2.363348,
         "description": "#7 -- Damarice Amao - \\[titre à venir\\]",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heredar-colecciones-fotograficas-postcoloniales-en-mundos-africanos-6",
-        "stages": [],
-        "id": 31
-    },
-    {
-        "title": "L’histoire de la photographie à Genève, à travers les collections de la Bibliothèque de Genève",
-        "category": "rasso",
-        "date": "2027-09-23",
-        "city": "Genève (12)",
-        "lat": 46.199554,
-        "lng": 6.145267,
-        "description": "Programme Off — Rendez-vous en lien avec le Bicentenaire de la Photographie",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lhistoire-de-la-photographie-a-geneve-a-travers-les-collections-de-la-bibliotheque-de-geneve-3987484",
         "stages": [],
         "id": 32
     },
@@ -396,18 +396,6 @@
         "id": 33
     },
     {
-        "title": "La photographie au musée d’Orsay : un parcours inédit dans les collections",
-        "category": "rasso",
-        "date": "2027-09-14",
-        "city": "Paris (75)",
-        "lat": 48.860372,
-        "lng": 2.325546,
-        "description": "La photographie au musée d’Orsay : un parcours inédit dans les collections",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-3852045",
-        "stages": [],
-        "id": 34
-    },
-    {
         "title": "CONFERENCE La Grèce antique par les monnaies, plongée dans les collections du Cabinet des Monnaies et Médailles de Marseille",
         "category": "rasso",
         "date": "2027-02-10",
@@ -416,6 +404,18 @@
         "lng": 5.37669,
         "description": "Événement des bibliothèques de Marseille",
         "url": "https://openagenda.com/bibliotheques-de-marseille/events/conference-la-grece-antique-par-les-monnaies-plongee-dans-les-collections-du-cabinet-des-monnaies-et-medailles-de-marseille",
+        "stages": [],
+        "id": 34
+    },
+    {
+        "title": "La photographie au musée d’Orsay : un parcours inédit dans les collections",
+        "category": "rasso",
+        "date": "2027-09-14",
+        "city": "Paris (75)",
+        "lat": 48.860372,
+        "lng": 2.325546,
+        "description": "La photographie au musée d’Orsay : un parcours inédit dans les collections",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-3852045",
         "stages": [],
         "id": 35
     },
@@ -660,18 +660,6 @@
         "id": 55
     },
     {
-        "title": "Visite commentée pour les groupes de l'exposition collective Réinventer la photographie #1",
-        "category": "rasso",
-        "date": "2027-02-02",
-        "city": "Pontault-Combault (77)",
-        "lat": 48.801484,
-        "lng": 2.606385,
-        "description": "Adaptée au niveau, à la nature de votre groupe et aux objectifs pédagogiques que vous poursuivez, ces visites prennent la forme d'un échange autour des oeuvres. Elles s'appuient sur l'apprentissage à…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-de-lexposition-collective-reinventer-la-photographie-1",
-        "stages": [],
-        "id": 56
-    },
-    {
         "title": "Exposition collective - Comme une forme commune",
         "category": "rasso",
         "date": "2027-03-08",
@@ -680,6 +668,18 @@
         "lng": 3.876734,
         "description": "Créé en mai 2020, le Collectif Hors Format réunit, aujourd’hui, huit photojournalistes et photographes documentaires : Victorine Alisse, Philémon Barbier, Audrey Delaporte, Léo Keler, Paul Lemaire…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-collective-comme-une-forme-commune",
+        "stages": [],
+        "id": 56
+    },
+    {
+        "title": "Visite commentée pour les groupes de l'exposition collective Réinventer la photographie #1",
+        "category": "rasso",
+        "date": "2027-02-02",
+        "city": "Pontault-Combault (77)",
+        "lat": 48.801484,
+        "lng": 2.606385,
+        "description": "Adaptée au niveau, à la nature de votre groupe et aux objectifs pédagogiques que vous poursuivez, ces visites prennent la forme d'un échange autour des oeuvres. Elles s'appuient sur l'apprentissage à…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-de-lexposition-collective-reinventer-la-photographie-1",
         "stages": [],
         "id": 57
     },
