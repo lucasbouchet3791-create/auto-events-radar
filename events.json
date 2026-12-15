@@ -192,18 +192,6 @@
         "id": 16
     },
     {
-        "title": "Visite olfactive des collections",
-        "category": "rasso",
-        "date": "2027-05-16",
-        "city": "Roubaix (59)",
-        "lat": 50.692168,
-        "lng": 3.167645,
-        "description": "Le 3e dimanche de chaque mois de 16h15 à 17h15, le musée La Piscine propose un itinéraire olfactif à travers les œuvres de nos collections",
-        "url": "https://openagenda.com/region-hauts-de-france/events/olfactorenbezoek-van-de-collecties-6847448",
-        "stages": [],
-        "id": 17
-    },
-    {
         "title": "LA COLLECTION TINELLE",
         "category": "rasso",
         "date": "2032-01-01",
@@ -212,6 +200,18 @@
         "lng": 2.307504,
         "description": "Proposition de spectacle pour le catalogue culturel du Loiret",
         "url": "https://openagenda.com/catalogue-culturel-du-loiret/events/la-collection-tinelle-640340",
+        "stages": [],
+        "id": 17
+    },
+    {
+        "title": "Visite olfactive des collections",
+        "category": "rasso",
+        "date": "2027-05-16",
+        "city": "Roubaix (59)",
+        "lat": 50.692168,
+        "lng": 3.167645,
+        "description": "Le 3e dimanche de chaque mois de 16h15 à 17h15, le musée La Piscine propose un itinéraire olfactif à travers les œuvres de nos collections",
+        "url": "https://openagenda.com/region-hauts-de-france/events/olfactorenbezoek-van-de-collecties-6847448",
         "stages": [],
         "id": 18
     },
@@ -312,18 +312,6 @@
         "id": 26
     },
     {
-        "title": "Empreintes de regards – Portraits d’artistes de la collection photographique de László Vass",
-        "category": "rasso",
-        "date": "2027-05-15",
-        "city": "Veszprém (82)",
-        "lat": 47.095013,
-        "lng": 17.904914,
-        "description": "La collection privée de László Vass, l’une des références majeures des courants hongrois et internationaux géométriques, constructivistes et non figuratifs, est largement reconnue. En revanche, le…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/empreintes-de-regards-portraits-dartistes-de-la-collection-photographique-de-laszlo-vass",
-        "stages": [],
-        "id": 27
-    },
-    {
         "title": "Entre précision et pragmatisme: l’étude sanitaire d’une collection de négatifs souples.",
         "category": "rasso",
         "date": "2027-09-28",
@@ -332,6 +320,18 @@
         "lng": 6.145267,
         "description": "Dans le cadre des cafés interactifs Memoriav & Programme Off du Bicentenaire de la Photographie",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/entre-precision-et-pragmatisme-letude-sanitaire-dune-collection-de-negatifs-souples-dans-le-cadre-des-cafes-interactifs-memoriav",
+        "stages": [],
+        "id": 27
+    },
+    {
+        "title": "Empreintes de regards – Portraits d’artistes de la collection photographique de László Vass",
+        "category": "rasso",
+        "date": "2027-05-15",
+        "city": "Veszprém (82)",
+        "lat": 47.095013,
+        "lng": 17.904914,
+        "description": "La collection privée de László Vass, l’une des références majeures des courants hongrois et internationaux géométriques, constructivistes et non figuratifs, est largement reconnue. En revanche, le…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/empreintes-de-regards-portraits-dartistes-de-la-collection-photographique-de-laszlo-vass",
         "stages": [],
         "id": 28
     },
@@ -384,18 +384,6 @@
         "id": 32
     },
     {
-        "title": "L’histoire de la photographie à Genève, à travers les collections de la Bibliothèque de Genève",
-        "category": "rasso",
-        "date": "2027-09-23",
-        "city": "Genève (12)",
-        "lat": 46.199554,
-        "lng": 6.145267,
-        "description": "Programme Off — Rendez-vous en lien avec le Bicentenaire de la Photographie",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lhistoire-de-la-photographie-a-geneve-a-travers-les-collections-de-la-bibliotheque-de-geneve-3987484",
-        "stages": [],
-        "id": 33
-    },
-    {
         "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #7 - Damarice Amao",
         "category": "rasso",
         "date": "2027-03-08",
@@ -404,6 +392,18 @@
         "lng": 2.363348,
         "description": "#7 -- Damarice Amao - \\[titre à venir\\]",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heredar-colecciones-fotograficas-postcoloniales-en-mundos-africanos-6",
+        "stages": [],
+        "id": 33
+    },
+    {
+        "title": "L’histoire de la photographie à Genève, à travers les collections de la Bibliothèque de Genève",
+        "category": "rasso",
+        "date": "2027-09-23",
+        "city": "Genève (12)",
+        "lat": 46.199554,
+        "lng": 6.145267,
+        "description": "Programme Off — Rendez-vous en lien avec le Bicentenaire de la Photographie",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lhistoire-de-la-photographie-a-geneve-a-travers-les-collections-de-la-bibliotheque-de-geneve-3987484",
         "stages": [],
         "id": 34
     },
