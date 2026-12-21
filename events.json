@@ -240,18 +240,6 @@
         "id": 20
     },
     {
-        "title": "LA COLLECTION TINELLE",
-        "category": "rasso",
-        "date": "2032-01-01",
-        "city": null,
-        "lat": 47.913872,
-        "lng": 2.307504,
-        "description": "Proposition de spectacle pour le catalogue culturel du Loiret",
-        "url": "https://openagenda.com/catalogue-culturel-du-loiret/events/la-collection-tinelle-640340",
-        "stages": [],
-        "id": 21
-    },
-    {
         "title": "Visite olfactive des collections",
         "category": "rasso",
         "date": "2027-05-16",
@@ -260,6 +248,18 @@
         "lng": 3.167645,
         "description": "Le 3e dimanche de chaque mois de 16h15 à 17h15, le musée La Piscine propose un itinéraire olfactif à travers les œuvres de nos collections",
         "url": "https://openagenda.com/region-hauts-de-france/events/olfactorenbezoek-van-de-collecties-6847448",
+        "stages": [],
+        "id": 21
+    },
+    {
+        "title": "LA COLLECTION TINELLE",
+        "category": "rasso",
+        "date": "2032-01-01",
+        "city": null,
+        "lat": 47.913872,
+        "lng": 2.307504,
+        "description": "Proposition de spectacle pour le catalogue culturel du Loiret",
+        "url": "https://openagenda.com/catalogue-culturel-du-loiret/events/la-collection-tinelle-640340",
         "stages": [],
         "id": 22
     },
@@ -444,18 +444,6 @@
         "id": 37
     },
     {
-        "title": "La photographie au musée d’Orsay : un parcours inédit dans les collections",
-        "category": "rasso",
-        "date": "2027-09-14",
-        "city": "Paris (75)",
-        "lat": 48.860372,
-        "lng": 2.325546,
-        "description": "La photographie au musée d’Orsay : un parcours inédit dans les collections",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-3852045",
-        "stages": [],
-        "id": 38
-    },
-    {
         "title": "CONFERENCE La Grèce antique par les monnaies, plongée dans les collections du Cabinet des Monnaies et Médailles de Marseille",
         "category": "rasso",
         "date": "2027-02-10",
@@ -464,6 +452,18 @@
         "lng": 5.37669,
         "description": "Événement des bibliothèques de Marseille",
         "url": "https://openagenda.com/bibliotheques-de-marseille/events/conference-la-grece-antique-par-les-monnaies-plongee-dans-les-collections-du-cabinet-des-monnaies-et-medailles-de-marseille",
+        "stages": [],
+        "id": 38
+    },
+    {
+        "title": "La photographie au musée d’Orsay : un parcours inédit dans les collections",
+        "category": "rasso",
+        "date": "2027-09-14",
+        "city": "Paris (75)",
+        "lat": 48.860372,
+        "lng": 2.325546,
+        "description": "La photographie au musée d’Orsay : un parcours inédit dans les collections",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-3852045",
         "stages": [],
         "id": 39
     },
