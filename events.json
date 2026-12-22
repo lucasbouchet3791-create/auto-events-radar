@@ -156,18 +156,6 @@
         "id": 13
     },
     {
-        "title": "Rétromobile 2027",
-        "category": "rasso",
-        "date": "2027-02-03",
-        "city": "PARIS (75)",
-        "lat": 48.830271,
-        "lng": 2.288066,
-        "description": "Créé en 1976, Rétromobile est aujourd'hui l'un des plus prestigieux salons de l'automobile de collection en Europe.",
-        "url": "https://openagenda.com/fnac-spectacles/events/retromobile-2027-3233840",
-        "stages": [],
-        "id": 14
-    },
-    {
         "title": "Rétrospective Rajak Ohanian",
         "category": "rasso",
         "date": "2027-03-01",
@@ -176,6 +164,18 @@
         "lng": 2.371846,
         "description": "L'exposition rétrospective de Rajak Ohanian (1933–2023) présente un vaste parcours à travers son œuvre photographique au siège du Parti communiste français, place du Colonel-Fabien à Paris.",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/retrospective-rajak-ohanian",
+        "stages": [],
+        "id": 14
+    },
+    {
+        "title": "Rétromobile 2027",
+        "category": "rasso",
+        "date": "2027-02-03",
+        "city": "PARIS (75)",
+        "lat": 48.830271,
+        "lng": 2.288066,
+        "description": "Créé en 1976, Rétromobile est aujourd'hui l'un des plus prestigieux salons de l'automobile de collection en Europe.",
+        "url": "https://openagenda.com/fnac-spectacles/events/retromobile-2027-3233840",
         "stages": [],
         "id": 15
     },
@@ -444,18 +444,6 @@
         "id": 37
     },
     {
-        "title": "CONFERENCE La Grèce antique par les monnaies, plongée dans les collections du Cabinet des Monnaies et Médailles de Marseille",
-        "category": "rasso",
-        "date": "2027-02-10",
-        "city": "Marseille (13)",
-        "lat": 43.298972,
-        "lng": 5.37669,
-        "description": "Événement des bibliothèques de Marseille",
-        "url": "https://openagenda.com/bibliotheques-de-marseille/events/conference-la-grece-antique-par-les-monnaies-plongee-dans-les-collections-du-cabinet-des-monnaies-et-medailles-de-marseille",
-        "stages": [],
-        "id": 38
-    },
-    {
         "title": "La photographie au musée d’Orsay : un parcours inédit dans les collections",
         "category": "rasso",
         "date": "2027-09-14",
@@ -464,6 +452,18 @@
         "lng": 2.325546,
         "description": "La photographie au musée d’Orsay : un parcours inédit dans les collections",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-3852045",
+        "stages": [],
+        "id": 38
+    },
+    {
+        "title": "CONFERENCE La Grèce antique par les monnaies, plongée dans les collections du Cabinet des Monnaies et Médailles de Marseille",
+        "category": "rasso",
+        "date": "2027-02-10",
+        "city": "Marseille (13)",
+        "lat": 43.298972,
+        "lng": 5.37669,
+        "description": "Événement des bibliothèques de Marseille",
+        "url": "https://openagenda.com/bibliotheques-de-marseille/events/conference-la-grece-antique-par-les-monnaies-plongee-dans-les-collections-du-cabinet-des-monnaies-et-medailles-de-marseille",
         "stages": [],
         "id": 39
     },
@@ -480,6 +480,18 @@
         "id": 40
     },
     {
+        "title": "Voulzy Collection (création hommage)",
+        "category": "rasso",
+        "date": "2027-01-26",
+        "city": "Paris (75)",
+        "lat": 48.854069,
+        "lng": 2.372903,
+        "description": "CONCERT ASSIS/DEBOUT - Placement libre. Après trois représentations à guichets fermés pour la 40e édition du Festival de Marne 2026, la création hommage Voulzy Collection revient au Café de la Danse…",
+        "url": "https://openagenda.com/seeticket/events/voulzy-collection-creation-hommage",
+        "stages": [],
+        "id": 41
+    },
+    {
         "title": "Exposition La Gascogne de Daniel Maigné : une sélection de photographies issue de la collection départementale au Musée du paysan gascon de Toujouse",
         "category": "rasso",
         "date": "2027-07-10",
@@ -489,7 +501,7 @@
         "description": "Exposition La Gascogne de Daniel Maigné : une sélection de photographies issue de la collection départementale",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-la-gascogne-de-daniel-maigne-une-selection-ide-photographies-issue-de-la-collection-departementale-au-musee-du-paysan-gascon-de-toujouse",
         "stages": [],
-        "id": 41
+        "id": 42
     },
     {
         "title": "S'enraciner dans le corps...La collection de Nathalie Casabo Emprin en Ardèche verte",
@@ -501,31 +513,7 @@
         "description": "Installée depuis quelques années sur les monts du Pilat, à Vanosc, où j’ai replanté mes racines, je continue de revisiter mon passé. Après l’Accroche Cœur, rétrospective de ma collection présentée au…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/laccroche-coeur",
         "stages": [],
-        "id": 42
-    },
-    {
-        "title": "Voulzy Collection (création hommage)",
-        "category": "rasso",
-        "date": "2027-01-26",
-        "city": "Paris (75)",
-        "lat": 48.854069,
-        "lng": 2.372903,
-        "description": "CONCERT ASSIS/DEBOUT - Placement libre. Après trois représentations à guichets fermés pour la 40e édition du Festival de Marne 2026, la création hommage Voulzy Collection revient au Café de la Danse…",
-        "url": "https://openagenda.com/seeticket/events/voulzy-collection-creation-hommage",
-        "stages": [],
         "id": 43
-    },
-    {
-        "title": "S'enraciner dans nos origines, la collection de Nathalie Casabo Emprin en Ardèche verte",
-        "category": "rasso",
-        "date": "2027-07-12",
-        "city": "Annonay (07)",
-        "lat": 45.237162,
-        "lng": 4.670284,
-        "description": "S’enraciner…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/senracinerla-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
-        "stages": [],
-        "id": 44
     },
     {
         "title": "Lancement de la mise en ligne des collections",
@@ -537,19 +525,19 @@
         "description": "Le CRP/ Centre régional de la photographie Hauts-de-France célèbre le lancement de la mise en ligne de ses collections lors du vernissage de l'exposition « Donner à voir. 10.000 photographies dans du…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lancement-de-la-mise-en-ligne-des-collections",
         "stages": [],
-        "id": 45
+        "id": 44
     },
     {
-        "title": "S’enraciner dans la vie - Sida et prévention \n(S’enraciner :  La collection de Nathalie Casabo-Emprin en Ardèche verte)",
+        "title": "S'enraciner dans nos origines, la collection de Nathalie Casabo Emprin en Ardèche verte",
         "category": "rasso",
-        "date": "2027-07-02",
+        "date": "2027-07-12",
         "city": "Annonay (07)",
-        "lat": 45.24019,
-        "lng": 4.669102,
-        "description": "S’enraciner dans la vie",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-senraciner-dans-la-vie-sida-et-prevention-senraciner-la-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
+        "lat": 45.237162,
+        "lng": 4.670284,
+        "description": "S’enraciner…",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/senracinerla-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
         "stages": [],
-        "id": 46
+        "id": 45
     },
     {
         "title": "Donner à voir. 10 000 photographies dans les collections du CRP/",
@@ -560,6 +548,18 @@
         "lng": 3.385825,
         "description": "Le CRP/ Centre régional de la photographie Hauts-de-France célèbre la photographie en ouvrant grand ses collections ! Avec la mise en ligne de l’intégralité de ses fonds le…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/donner-a-voir-10-000-photographies-dans-les-collections-du-crp",
+        "stages": [],
+        "id": 46
+    },
+    {
+        "title": "S’enraciner dans la vie - Sida et prévention \n(S’enraciner :  La collection de Nathalie Casabo-Emprin en Ardèche verte)",
+        "category": "rasso",
+        "date": "2027-07-02",
+        "city": "Annonay (07)",
+        "lat": 45.24019,
+        "lng": 4.669102,
+        "description": "S’enraciner dans la vie",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-senraciner-dans-la-vie-sida-et-prevention-senraciner-la-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
         "stages": [],
         "id": 47
     },
@@ -684,6 +684,18 @@
         "id": 57
     },
     {
+        "title": "Au-delà de l'archive : nouvelles perspectives sur les collections d'images",
+        "category": "rasso",
+        "date": "2027-02-06",
+        "city": "Roubaix (59)",
+        "lat": 50.691035,
+        "lng": 3.188904,
+        "description": "Le CRP/ célèbre le Bicentenaire de la Photographie en proposant un cycle de conférences sur la thématique : 1826–2026 : penser la photographie depuis les collections.",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/classer-decrire-rendre-visible",
+        "stages": [],
+        "id": 58
+    },
+    {
         "title": "Visite commentée du dimanche de l'exposition collective Réinventer la photographie #2",
         "category": "rasso",
         "date": "2027-04-25",
@@ -693,7 +705,7 @@
         "description": "Visite commentée gratuite de l'exposition collective Réinventer la photographie #2",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-du-dimanche-de-lexposition-collective-reinventer-la-photographie-2",
         "stages": [],
-        "id": 58
+        "id": 59
     },
     {
         "title": "Réinventer la photographie #1, exposition collective.",
@@ -705,7 +717,7 @@
         "description": "Réinventer la photographie, est une exposition collective articulant les travaux issus des 15 projets lauréats de la Commande photographique nationale confiée par le ministère de la Culture au…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-collective-reinventer-la-photographie-1",
         "stages": [],
-        "id": 59
+        "id": 60
     },
     {
         "title": "Visite commentée du dimanche de l'exposition collective Réinventer la photographie #1",
@@ -717,7 +729,7 @@
         "description": "Visite commentée gratuite de l'exposition collective Réinventer la photographie #1",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-du-dimanche-de-lexposition-collective-reinventer-la-photographie-1",
         "stages": [],
-        "id": 60
+        "id": 61
     },
     {
         "title": "Exposition collective - Comme une forme commune",
@@ -729,7 +741,7 @@
         "description": "Créé en mai 2020, le Collectif Hors Format réunit, aujourd’hui, huit photojournalistes et photographes documentaires : Victorine Alisse, Philémon Barbier, Audrey Delaporte, Léo Keler, Paul Lemaire…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-collective-comme-une-forme-commune",
         "stages": [],
-        "id": 61
+        "id": 62
     },
     {
         "title": "Visite commentée pour les groupes de l'exposition collective Réinventer la photographie #1",
@@ -741,6 +753,6 @@
         "description": "Adaptée au niveau, à la nature de votre groupe et aux objectifs pédagogiques que vous poursuivez, ces visites prennent la forme d'un échange autour des oeuvres. Elles s'appuient sur l'apprentissage à…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-de-lexposition-collective-reinventer-la-photographie-1",
         "stages": [],
-        "id": 62
+        "id": 63
     }
 ]
