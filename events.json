@@ -396,18 +396,6 @@
         "id": 33
     },
     {
-        "title": "Visite guidée des collections du musée",
-        "category": "rasso",
-        "date": "2026-12-24",
-        "city": "Chateauneuf-sur-loire (45)",
-        "lat": 47.864687,
-        "lng": 2.217199,
-        "description": "Tous publics – Visite comprise dans le droit d’entrée du musée.",
-        "url": "https://openagenda.com/test-loiret-tourinsoft/events/visite-guidee-des-collections-du-musee-9294195",
-        "stages": [],
-        "id": 34
-    },
-    {
         "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #8 - Sammy Baloji",
         "category": "rasso",
         "date": "2027-03-22",
@@ -417,7 +405,7 @@
         "description": "#8 -- Sammy Baloji - Mesurer, négocier, et se réapproprier le projet de la modernité",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heredar-colecciones-fotograficas-postcoloniales-en-mundos-africanos-6-7754883",
         "stages": [],
-        "id": 35
+        "id": 34
     },
     {
         "title": "Collection et vie de Françis Chevalier, cheminot de Morat",
@@ -429,7 +417,7 @@
         "description": "Cette exposition est consacrée à la vie et à l’œuvre de Francis Chevalier (1937–2021), ancien chef de gare et formateur d’apprentis aux CFF (SBB/FFS) et membre fondateur de l’ESMC. Passionné de…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/sammlung-und-leben-von-francis-chevalier-eisenbahner-aus-murten",
         "stages": [],
-        "id": 36
+        "id": 35
     },
     {
         "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #7 - Damarice Amao",
@@ -441,7 +429,7 @@
         "description": "#7 -- Damarice Amao - \\[titre à venir\\]",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heredar-colecciones-fotograficas-postcoloniales-en-mundos-africanos-6",
         "stages": [],
-        "id": 37
+        "id": 36
     },
     {
         "title": "L’histoire de la photographie à Genève, à travers les collections de la Bibliothèque de Genève",
@@ -453,7 +441,7 @@
         "description": "Programme Off — Rendez-vous en lien avec le Bicentenaire de la Photographie",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lhistoire-de-la-photographie-a-geneve-a-travers-les-collections-de-la-bibliotheque-de-geneve-3987484",
         "stages": [],
-        "id": 38
+        "id": 37
     },
     {
         "title": "La Collection · Aude Denis, Cie Par dessus bord",
@@ -464,6 +452,18 @@
         "lng": 2.883865,
         "description": "Qu’est-ce qu’on a vraiment besoin de raconter ? Qu’est-ce qui vaut la peine d’être écrit, joué, transmis ? Avec ce spectacle, Aude Denis explore la question des héritages et de la mémoire.",
         "url": "https://openagenda.com/le-vivat/events/la-collection-aude-denis-cie-par-dessus-bord",
+        "stages": [],
+        "id": 38
+    },
+    {
+        "title": "CONFERENCE La Grèce antique par les monnaies, plongée dans les collections du Cabinet des Monnaies et Médailles de Marseille",
+        "category": "rasso",
+        "date": "2027-02-10",
+        "city": "Marseille (13)",
+        "lat": 43.298972,
+        "lng": 5.37669,
+        "description": "Événement des bibliothèques de Marseille",
+        "url": "https://openagenda.com/bibliotheques-de-marseille/events/conference-la-grece-antique-par-les-monnaies-plongee-dans-les-collections-du-cabinet-des-monnaies-et-medailles-de-marseille",
         "stages": [],
         "id": 39
     },
@@ -480,18 +480,6 @@
         "id": 40
     },
     {
-        "title": "CONFERENCE La Grèce antique par les monnaies, plongée dans les collections du Cabinet des Monnaies et Médailles de Marseille",
-        "category": "rasso",
-        "date": "2027-02-10",
-        "city": "Marseille (13)",
-        "lat": 43.298972,
-        "lng": 5.37669,
-        "description": "Événement des bibliothèques de Marseille",
-        "url": "https://openagenda.com/bibliotheques-de-marseille/events/conference-la-grece-antique-par-les-monnaies-plongee-dans-les-collections-du-cabinet-des-monnaies-et-medailles-de-marseille",
-        "stages": [],
-        "id": 41
-    },
-    {
         "title": "Les collections photographiques françaises : histoires en devenir",
         "category": "rasso",
         "date": "2027-01-14",
@@ -501,7 +489,7 @@
         "description": "Les Collections photographiques françaises: histoires en devenir",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/colloque-sur-les-collections-photographiques-francaises",
         "stages": [],
-        "id": 42
+        "id": 41
     },
     {
         "title": "Voulzy Collection (création hommage)",
@@ -513,7 +501,7 @@
         "description": "CONCERT ASSIS/DEBOUT - Placement libre. Après trois représentations à guichets fermés pour la 40e édition du Festival de Marne 2026, la création hommage Voulzy Collection revient au Café de la Danse…",
         "url": "https://openagenda.com/seeticket/events/voulzy-collection-creation-hommage",
         "stages": [],
-        "id": 43
+        "id": 42
     },
     {
         "title": "Exposition La Gascogne de Daniel Maigné : une sélection de photographies issue de la collection départementale au Musée du paysan gascon de Toujouse",
@@ -525,7 +513,7 @@
         "description": "Exposition La Gascogne de Daniel Maigné : une sélection de photographies issue de la collection départementale",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-la-gascogne-de-daniel-maigne-une-selection-ide-photographies-issue-de-la-collection-departementale-au-musee-du-paysan-gascon-de-toujouse",
         "stages": [],
-        "id": 44
+        "id": 43
     },
     {
         "title": "S'enraciner dans le corps...La collection de Nathalie Casabo Emprin en Ardèche verte",
@@ -537,7 +525,7 @@
         "description": "Installée depuis quelques années sur les monts du Pilat, à Vanosc, où j’ai replanté mes racines, je continue de revisiter mon passé. Après l’Accroche Cœur, rétrospective de ma collection présentée au…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/laccroche-coeur",
         "stages": [],
-        "id": 45
+        "id": 44
     },
     {
         "title": "S'enraciner dans nos origines, la collection de Nathalie Casabo Emprin en Ardèche verte",
@@ -549,7 +537,7 @@
         "description": "S’enraciner…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/senracinerla-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
         "stages": [],
-        "id": 46
+        "id": 45
     },
     {
         "title": "Lancement de la mise en ligne des collections",
@@ -561,7 +549,7 @@
         "description": "Le CRP/ Centre régional de la photographie Hauts-de-France célèbre le lancement de la mise en ligne de ses collections lors du vernissage de l'exposition « Donner à voir. 10.000 photographies dans du…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/lancement-de-la-mise-en-ligne-des-collections",
         "stages": [],
-        "id": 47
+        "id": 46
     },
     {
         "title": "S’enraciner dans la vie - Sida et prévention \n(S’enraciner :  La collection de Nathalie Casabo-Emprin en Ardèche verte)",
@@ -573,7 +561,7 @@
         "description": "S’enraciner dans la vie",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-senraciner-dans-la-vie-sida-et-prevention-senraciner-la-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
         "stages": [],
-        "id": 48
+        "id": 47
     },
     {
         "title": "Donner à voir. 10 000 photographies dans les collections du CRP/",
@@ -585,7 +573,7 @@
         "description": "Le CRP/ Centre régional de la photographie Hauts-de-France célèbre la photographie en ouvrant grand ses collections ! Avec la mise en ligne de l’intégralité de ses fonds le…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/donner-a-voir-10-000-photographies-dans-les-collections-du-crp",
         "stages": [],
-        "id": 49
+        "id": 48
     },
     {
         "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #6 - Camille Kaiser",
@@ -597,7 +585,7 @@
         "description": "Cycle de conférences proposé par Christine Barthe (musée du quai Branly – Jacques Chirac), Inès Boufouchk (ECPAD), Annabelle Lacour (musée du quai Branly – Jacques Chirac), Marian Nur Goni Paris 8), …",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heriter-collections-photographiques-postcoloniales-en-mondes-africains-6",
         "stages": [],
-        "id": 50
+        "id": 49
     },
     {
         "title": "Présentation d'une collection d'appareils photo du 19 et 20e siècle fabriquée en France.",
@@ -609,7 +597,7 @@
         "description": "Arnaud saudax, est un collectionneur d'appareils photo qui a consacré sa vie à collecter les marques françaises. Pour le bicentenaire, il exposera environ une centaine de pièces, dont certaines très…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/presentation-dune-collection-dappareils-photo-du-19-et-20e-siecle-fabriquee-en-france",
         "stages": [],
-        "id": 51
+        "id": 50
     },
     {
         "title": "S'enraciner dans l'Etre Nature, la collection de Nathalie Casabo Emprin en Ardèche verte",
@@ -621,7 +609,7 @@
         "description": "S’enraciner dans l’Etre Nature",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/senracinerla-collection-de-nathalie-casabo-emprin-en-ardeche-verte-8921409",
         "stages": [],
-        "id": 52
+        "id": 51
     },
     {
         "title": "Le verre, au-delà de la matière. Les collections du Cirva",
@@ -633,7 +621,7 @@
         "description": "Visite commentée de l'exposition",
         "url": "https://openagenda.com/coolturalia/events/le-verre-au-dela-de-la-matiere-les-collections-du-cirva-2176218",
         "stages": [],
-        "id": 53
+        "id": 52
     },
     {
         "title": "Hériter ? Collections photographiques (post)coloniales en mondes africains. #5 - Margaux Lavernhe",
@@ -645,7 +633,7 @@
         "description": "Cycle de conférences proposé par Christine Barthe (musée du quai Branly – Jacques Chirac), Inès Boufouchk (ECPAD), Annabelle Lacour (musée du quai Branly – Jacques Chirac), Marian Nur Goni Paris 8), …",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/heriter-collections-photographiques-postcoloniales-en-mondes-africains-5",
         "stages": [],
-        "id": 54
+        "id": 53
     },
     {
         "title": "Exposition GRAND ANGLE - Dialogue entre les collections du musée des Beaux-Arts d’Agen et les photographies du Frac MÉCA",
@@ -657,7 +645,7 @@
         "description": "L’exposition réunit des oeuvres des collections du musée des Beaux-Arts d’Agen, mises en résonance avec des photographies issues de la collection du Frac Nouvelle-Aquitaine MÉCA, dans le cadre d’une…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-grand-angle-dialogue-entre-les-collections-du-musee-des-beaux-arts-dagen-et-les-photographies-du-frac-meca",
         "stages": [],
-        "id": 55
+        "id": 54
     },
     {
         "title": "Musée Réattu, une collection photographique pionnière",
@@ -668,6 +656,18 @@
         "lng": 4.625835,
         "description": "Le directeur du Musée Réattu, Daniel Rouvier, présente l’histoire et l’esprit de la collection du musée à Arles. Dès 1965, le Musée Réattu se distingue en devenant le premier musée de France à…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/comment-arles-est-devenue-la-capitale-de-la-photographie",
+        "stages": [],
+        "id": 55
+    },
+    {
+        "title": "S'enraciner dans la terre, l'humain, la matière, la collection de Nathalie Casabo Emprin en Ardèche verte",
+        "category": "rasso",
+        "date": "2027-07-02",
+        "city": "Vernoux-en-Vivarais (07)",
+        "lat": 44.896964,
+        "lng": 4.642073,
+        "description": "Rencontre avec Nathalie Casabo Emprin au sujet de sa collection",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/senraciner-la-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
         "stages": [],
         "id": 56
     },
@@ -684,18 +684,6 @@
         "id": 57
     },
     {
-        "title": "S'enraciner dans la terre, l'humain, la matière, la collection de Nathalie Casabo Emprin en Ardèche verte",
-        "category": "rasso",
-        "date": "2027-07-02",
-        "city": "Vernoux-en-Vivarais (07)",
-        "lat": 44.896964,
-        "lng": 4.642073,
-        "description": "Rencontre avec Nathalie Casabo Emprin au sujet de sa collection",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/senraciner-la-collection-de-nathalie-casabo-emprin-en-ardeche-verte",
-        "stages": [],
-        "id": 58
-    },
-    {
         "title": "Sêma. De l’image au récit méditerranéen - Un regard sur la collection photographique de la Fondation des Treilles.",
         "category": "rasso",
         "date": "2027-06-21",
@@ -705,7 +693,7 @@
         "description": "Sêma. De l’image au récit méditerranéen",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/sema-de-limage-au-recit-mediterraneen-un-regard-sur-la-collection-photographique-de-la-fondation-des-treilles",
         "stages": [],
-        "id": 59
+        "id": 58
     },
     {
         "title": "Au-delà de l'archive : nouvelles perspectives sur les collections d'images",
@@ -717,7 +705,7 @@
         "description": "Le CRP/ célèbre le Bicentenaire de la Photographie en proposant un cycle de conférences sur la thématique : 1826–2026 : penser la photographie depuis les collections.",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/classer-decrire-rendre-visible",
         "stages": [],
-        "id": 60
+        "id": 59
     },
     {
         "title": "Visite commentée du dimanche de l'exposition collective Réinventer la photographie #2",
@@ -729,7 +717,7 @@
         "description": "Visite commentée gratuite de l'exposition collective Réinventer la photographie #2",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-du-dimanche-de-lexposition-collective-reinventer-la-photographie-2",
         "stages": [],
-        "id": 61
+        "id": 60
     },
     {
         "title": "Réinventer la photographie #1, exposition collective.",
@@ -741,7 +729,7 @@
         "description": "Réinventer la photographie, est une exposition collective articulant les travaux issus des 15 projets lauréats de la Commande photographique nationale confiée par le ministère de la Culture au…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-collective-reinventer-la-photographie-1",
         "stages": [],
-        "id": 62
+        "id": 61
     },
     {
         "title": "Visite commentée du dimanche de l'exposition collective Réinventer la photographie #1",
@@ -753,7 +741,7 @@
         "description": "Visite commentée gratuite de l'exposition collective Réinventer la photographie #1",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-du-dimanche-de-lexposition-collective-reinventer-la-photographie-1",
         "stages": [],
-        "id": 63
+        "id": 62
     },
     {
         "title": "Exposition collective - Comme une forme commune",
@@ -765,7 +753,7 @@
         "description": "Créé en mai 2020, le Collectif Hors Format réunit, aujourd’hui, huit photojournalistes et photographes documentaires : Victorine Alisse, Philémon Barbier, Audrey Delaporte, Léo Keler, Paul Lemaire…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-collective-comme-une-forme-commune",
         "stages": [],
-        "id": 64
+        "id": 63
     },
     {
         "title": "Visite commentée pour les groupes de l'exposition collective Réinventer la photographie #1",
@@ -777,6 +765,6 @@
         "description": "Adaptée au niveau, à la nature de votre groupe et aux objectifs pédagogiques que vous poursuivez, ces visites prennent la forme d'un échange autour des oeuvres. Elles s'appuient sur l'apprentissage à…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-de-lexposition-collective-reinventer-la-photographie-1",
         "stages": [],
-        "id": 65
+        "id": 64
     }
 ]
