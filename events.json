@@ -192,18 +192,6 @@
         "id": 16
     },
     {
-        "title": "Rétrospective Rajak Ohanian",
-        "category": "rasso",
-        "date": "2027-03-01",
-        "city": "Paris (75)",
-        "lat": 48.877695,
-        "lng": 2.371846,
-        "description": "L'exposition rétrospective de Rajak Ohanian (1933–2023) présente un vaste parcours à travers son œuvre photographique au siège du Parti communiste français, place du Colonel-Fabien à Paris.",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/retrospective-rajak-ohanian",
-        "stages": [],
-        "id": 17
-    },
-    {
         "title": "Rétromobile 2027",
         "category": "rasso",
         "date": "2027-02-03",
@@ -212,6 +200,18 @@
         "lng": 2.288066,
         "description": "Créé en 1976, Rétromobile est aujourd'hui l'un des plus prestigieux salons de l'automobile de collection en Europe.",
         "url": "https://openagenda.com/fnac-spectacles/events/retromobile-2027-3233840",
+        "stages": [],
+        "id": 17
+    },
+    {
+        "title": "Rétrospective Rajak Ohanian",
+        "category": "rasso",
+        "date": "2027-03-01",
+        "city": "Paris (75)",
+        "lat": 48.877695,
+        "lng": 2.371846,
+        "description": "L'exposition rétrospective de Rajak Ohanian (1933–2023) présente un vaste parcours à travers son œuvre photographique au siège du Parti communiste français, place du Colonel-Fabien à Paris.",
+        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/retrospective-rajak-ohanian",
         "stages": [],
         "id": 18
     },
@@ -468,18 +468,6 @@
         "id": 39
     },
     {
-        "title": "CONFERENCE La Grèce antique par les monnaies, plongée dans les collections du Cabinet des Monnaies et Médailles de Marseille",
-        "category": "rasso",
-        "date": "2027-02-10",
-        "city": "Marseille (13)",
-        "lat": 43.298972,
-        "lng": 5.37669,
-        "description": "Événement des bibliothèques de Marseille",
-        "url": "https://openagenda.com/bibliotheques-de-marseille/events/conference-la-grece-antique-par-les-monnaies-plongee-dans-les-collections-du-cabinet-des-monnaies-et-medailles-de-marseille",
-        "stages": [],
-        "id": 40
-    },
-    {
         "title": "La photographie au musée d’Orsay : un parcours inédit dans les collections",
         "category": "rasso",
         "date": "2027-09-14",
@@ -488,6 +476,18 @@
         "lng": 2.325546,
         "description": "La photographie au musée d’Orsay : un parcours inédit dans les collections",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-3852045",
+        "stages": [],
+        "id": 40
+    },
+    {
+        "title": "CONFERENCE La Grèce antique par les monnaies, plongée dans les collections du Cabinet des Monnaies et Médailles de Marseille",
+        "category": "rasso",
+        "date": "2027-02-10",
+        "city": "Marseille (13)",
+        "lat": 43.298972,
+        "lng": 5.37669,
+        "description": "Événement des bibliothèques de Marseille",
+        "url": "https://openagenda.com/bibliotheques-de-marseille/events/conference-la-grece-antique-par-les-monnaies-plongee-dans-les-collections-du-cabinet-des-monnaies-et-medailles-de-marseille",
         "stages": [],
         "id": 41
     },
@@ -504,18 +504,6 @@
         "id": 42
     },
     {
-        "title": "Voulzy Collection (création hommage)",
-        "category": "rasso",
-        "date": "2027-01-26",
-        "city": "Paris (75)",
-        "lat": 48.854069,
-        "lng": 2.372903,
-        "description": "CONCERT ASSIS/DEBOUT - Placement libre. Après trois représentations à guichets fermés pour la 40e édition du Festival de Marne 2026, la création hommage Voulzy Collection revient au Café de la Danse…",
-        "url": "https://openagenda.com/seeticket/events/voulzy-collection-creation-hommage",
-        "stages": [],
-        "id": 43
-    },
-    {
         "title": "Exposition La Gascogne de Daniel Maigné : une sélection de photographies issue de la collection départementale au Musée du paysan gascon de Toujouse",
         "category": "rasso",
         "date": "2027-07-10",
@@ -525,7 +513,7 @@
         "description": "Exposition La Gascogne de Daniel Maigné : une sélection de photographies issue de la collection départementale",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-la-gascogne-de-daniel-maigne-une-selection-ide-photographies-issue-de-la-collection-departementale-au-musee-du-paysan-gascon-de-toujouse",
         "stages": [],
-        "id": 44
+        "id": 43
     },
     {
         "title": "S'enraciner dans le corps...La collection de Nathalie Casabo Emprin en Ardèche verte",
@@ -536,6 +524,18 @@
         "lng": 4.535894,
         "description": "Installée depuis quelques années sur les monts du Pilat, à Vanosc, où j’ai replanté mes racines, je continue de revisiter mon passé. Après l’Accroche Cœur, rétrospective de ma collection présentée au…",
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/laccroche-coeur",
+        "stages": [],
+        "id": 44
+    },
+    {
+        "title": "Voulzy Collection (création hommage)",
+        "category": "rasso",
+        "date": "2027-01-26",
+        "city": "Paris (75)",
+        "lat": 48.854069,
+        "lng": 2.372903,
+        "description": "CONCERT ASSIS/DEBOUT - Placement libre. Après trois représentations à guichets fermés pour la 40e édition du Festival de Marne 2026, la création hommage Voulzy Collection revient au Café de la Danse…",
+        "url": "https://openagenda.com/seeticket/events/voulzy-collection-creation-hommage",
         "stages": [],
         "id": 45
     },
@@ -778,17 +778,5 @@
         "url": "https://openagenda.com/bicentenaire-photographie-fr/events/visite-commentee-de-lexposition-collective-reinventer-la-photographie-1",
         "stages": [],
         "id": 65
-    },
-    {
-        "title": "Exposition collective Sécantes #2",
-        "category": "rasso",
-        "date": "2027-09-10",
-        "city": "Pantin (93)",
-        "lat": 48.895255,
-        "lng": 2.412841,
-        "description": "Sécantes est une exposition collective réunissant cinq artistes du collectif Diamètre 15 Montreuil — Celia Boulesteix, Flavie L.T, Julie Laporte, Bérénice Lefebvre et Léa Rivera Hadjes — ainsi que la…",
-        "url": "https://openagenda.com/bicentenaire-photographie-fr/events/exposition-collective-secantes-6050728",
-        "stages": [],
-        "id": 66
     }
 ]
